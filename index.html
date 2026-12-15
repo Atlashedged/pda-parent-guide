@@ -1,0 +1,1929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PDA in Children — Calming Parent Guide &amp; Research</title>
+  <meta name="description" content="Accessible, calming progressive-disclosure guide to diagnostic, behavioral, and therapeutic research on Pathological Demand Avoidance (PDA) in children." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="PDA Guide" />
+  <meta name="theme-color" content="#276759" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23276759'/%3E%3Cpath d='M32 50c9-5.2 15-12.8 15-21.6V19L32 13.6 17 19v9.4C17 37.2 23 44.8 32 50z' fill='none' stroke='%23f6f7f4' stroke-width='4' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <script>
+    // Ensure standalone browser views have calm sage-parchment tokens (and a Day/Night switch) without overriding host tokens
+    (function () {
+      const DARK_TOKENS = {
+        '--background': '#131817',
+        '--content': '#18201e',
+        '--card': '#1b2422',
+        '--sidebar': '#151c1a',
+        '--border': '#2b3936',
+        '--card-border': '#263330',
+        '--foreground': '#e9efed',
+        '--muted-foreground': '#a6b8b3',
+        '--primary': '#6fb8a6',
+        '--primary-foreground': '#0d1916',
+        '--secondary': '#23312e',
+        '--secondary-foreground': '#dce8e5',
+        '--accent': '#7fa9c4',
+        '--success': '#6ec295',
+        '--warning': '#e0b26b',
+        '--error': '#e08579',
+        '--chart-1': '#6fb8a6',
+        '--chart-2': '#7fa9c4',
+        '--chart-3': '#c7a46c',
+        '--chart-4': '#9ab87a',
+        '--chart-5': '#c98e82'
+      };
+      const LIGHT_TOKENS = {
+        '--background': '#f6f7f4',
+        '--content': '#fcfcfa',
+        '--card': '#ffffff',
+        '--sidebar': '#eff2ed',
+        '--border': '#d8dfd8',
+        '--card-border': '#e2e8e2',
+        '--foreground': '#1b2623',
+        '--muted-foreground': '#4c5d58',
+        '--primary': '#276759',
+        '--primary-foreground': '#ffffff',
+        '--secondary': '#e8efec',
+        '--secondary-foreground': '#1d3b34',
+        '--accent': '#38627a',
+        '--success': '#236b48',
+        '--warning': '#8a5a14',
+        '--error': '#9e3b2e',
+        '--chart-1': '#276759',
+        '--chart-2': '#3c6e8c',
+        '--chart-3': '#9a6b28',
+        '--chart-4': '#4d7c3f',
+        '--chart-5': '#a64d3d'
+      };
+      window.__applyStandaloneTheme = function (isDark) {
+        const root = document.documentElement;
+        const palette = isDark ? DARK_TOKENS : LIGHT_TOKENS;
+        Object.entries(palette).forEach(([k, v]) => root.style.setProperty(k, v));
+        window.__isDarkStandalone = isDark;
+      };
+      const root = document.documentElement;
+      const computed = getComputedStyle(root).getPropertyValue('--background').trim();
+      if (!computed) {
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        window.__applyStandaloneTheme(prefersDark);
+      }
+    })();
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+    html.font-large {
+      font-size: 18px;
+    }
+    body {
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
+    }
+    body.comfort-spacing {
+      letter-spacing: 0.015em;
+      word-spacing: 0.06em;
+      line-height: 1.78;
+    }
+    h1, h2, h3, h4 {
+      text-wrap: balance;
+      line-height: 1.22;
+    }
+    p, li {
+      text-wrap: pretty;
+    }
+    .prose-measure {
+      max-width: 66ch;
+    }
+
+    /* Soft organic tints derived strictly from host semantic variables */
+    .surface-calm {
+      background: color-mix(in srgb, var(--primary) 6%, var(--card));
+    }
+    .surface-soft {
+      background: color-mix(in srgb, var(--secondary) 55%, var(--card));
+    }
+    .surface-safe {
+      background: color-mix(in srgb, var(--success) 9%, var(--card));
+      border-color: color-mix(in srgb, var(--success) 32%, var(--border));
+    }
+    .surface-caution {
+      background: color-mix(in srgb, var(--error) 7%, var(--card));
+      border-color: color-mix(in srgb, var(--error) 28%, var(--border));
+    }
+    .surface-amber {
+      background: color-mix(in srgb, var(--warning) 9%, var(--card));
+      border-color: color-mix(in srgb, var(--warning) 30%, var(--border));
+    }
+    .hero-wash {
+      background:
+        radial-gradient(120% 110% at 95% 0%, color-mix(in srgb, var(--primary) 12%, transparent) 0%, transparent 65%),
+        radial-gradient(90% 100% at 0% 100%, color-mix(in srgb, var(--chart-2) 10%, transparent) 0%, transparent 60%),
+        var(--card);
+    }
+
+    /* Accessible controls: 44px min touch target where interactive, all 5 states */
+    .ctrl-btn {
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease, box-shadow 160ms ease, transform 100ms ease;
+    }
+    .ctrl-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+    }
+    .ctrl-btn:active:not(:disabled) {
+      transform: translateY(1px);
+    }
+    .ctrl-btn:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 2px;
+    }
+    .ctrl-btn:disabled {
+      opacity: 0.48;
+      cursor: not-allowed;
+    }
+
+    /* Skip link for keyboard users */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0.5rem;
+      z-index: 100;
+      padding: 0.65rem 1rem;
+      border-radius: 0.5rem;
+      background: var(--primary);
+      color: var(--primary-foreground);
+      font-weight: 600;
+    }
+    .skip-link:focus {
+      left: 1rem;
+    }
+
+    /* Smooth progressive disclosure */
+    .disclosure-panel {
+      animation: gentleUnfold 200ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    @keyframes gentleUnfold {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Co-regulation 10-second breathing cycle (4s inhale, 6s exhale) */
+    .breath-orb {
+      animation: breatheCycle 10s ease-in-out infinite;
+    }
+    @keyframes breatheCycle {
+      0%, 100% { transform: scale(0.76); opacity: 0.65; }
+      40% { transform: scale(1.12); opacity: 1; }
+    }
+
+    /* Respect prefers-reduced-motion and manual calm-motion mode */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .disclosure-panel, .breath-orb, .ctrl-btn {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+    html.reduce-motion .disclosure-panel,
+    html.reduce-motion .breath-orb,
+    html.reduce-motion .ctrl-btn {
+      animation: none !important;
+      transition: none !important;
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @media print {
+      .no-print { display: none !important; }
+      body { background: transparent !important; }
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] m-0 p-0">
+  <a href="#main-workspace" class="skip-link">Skip to main guide</a>
+
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 py-5 sm:py-8 space-y-6">
+
+    <!-- =================================================================== -->
+    <!-- CALM HERO HEADER + CO-REGULATION BREATHING & ACCESSIBILITY CONTROLS -->
+    <!-- =================================================================== -->
+    <header class="hero-wash rounded-2xl border border-[var(--border)] p-5 sm:p-7 space-y-5 relative overflow-hidden">
+      <!-- Subtle decorative organic horizon curve (aria-hidden) -->
+      <svg aria-hidden="true" class="pointer-events-none absolute right-0 top-0 w-56 h-36 opacity-25" viewBox="0 0 240 150" fill="none">
+        <path d="M40 -10 C 90 55, 175 30, 250 95" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" />
+        <path d="M85 -15 C 125 40, 195 25, 255 70" stroke="var(--chart-2)" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="195" cy="44" r="22" fill="var(--primary)" fill-opacity="0.14" />
+      </svg>
+
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-4 relative">
+        <div class="space-y-2">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold tracking-wide uppercase text-[var(--primary)]">
+            <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 21c4.5-2.6 7.5-6.4 7.5-10.8V5.5L12 2.8 4.5 5.5v4.7C4.5 14.6 7.5 18.4 12 21z" stroke-linejoin="round"/>
+            </svg>
+            <span>Evidence Synthesis · Updated Dec 2026</span>
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-semibold tracking-tight text-[var(--foreground)]">
+            Pathological Demand Avoidance in Children
+          </h1>
+          <p class="text-[0.95rem] text-[var(--muted-foreground)] prose-measure">
+            Start with one calm step at a time. Open clinical mechanisms and peer-reviewed study data whenever you have space for deeper detail.
+          </p>
+        </div>
+
+        <!-- Top Utility Actions: Co-Regulate Pacer + Accessibility Menu -->
+        <div class="no-print flex flex-wrap items-center gap-2 shrink-0">
+          <button id="breath-toggle-btn" type="button" onclick="toggleBreathingDrawer()"
+            aria-expanded="false" aria-controls="breathing-drawer"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm font-medium text-[var(--foreground)]">
+            <span class="w-2.5 h-2.5 rounded-full bg-[var(--primary)]"></span>
+            <span>30s Parent Reset</span>
+          </button>
+
+          <button id="a11y-toggle-btn" type="button" onclick="toggleA11yDrawer()"
+            aria-expanded="false" aria-controls="a11y-drawer"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-sm font-medium text-[var(--foreground)]">
+            <svg aria-hidden="true" class="w-4 h-4 text-[var(--primary)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="4.5" r="2"/>
+              <path d="M5 8.5h14M12 8.5v5.5m0 0l-3.5 6m3.5-6l3.5 6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Reading Comfort</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Progressive Drawer A: 30-Second Parent Co-Regulation Pacer -->
+      <div id="breathing-drawer" class="hidden disclosure-panel rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-4 sm:p-5">
+        <div class="flex flex-col sm:flex-row items-center gap-5">
+          <div class="relative w-32 h-32 flex items-center justify-center shrink-0" aria-hidden="true">
+            <div class="absolute inset-0 rounded-full border border-dashed border-[var(--border)] opacity-70"></div>
+            <div class="breath-orb absolute inset-2.5 rounded-full" style="background: color-mix(in srgb, var(--primary) 20%, transparent); border: 2px solid var(--primary);"></div>
+            <div id="breath-phase-visual" class="relative text-center leading-tight">
+              <span class="block text-xs font-semibold text-[var(--foreground)]">Inhale</span>
+              <span class="block text-sm font-bold text-[var(--primary)]">4s</span>
+            </div>
+          </div>
+          <div class="space-y-1.5 text-center sm:text-left flex-1">
+            <div class="text-sm font-semibold text-[var(--foreground)]" id="breath-live-label" aria-live="polite">
+              Inhale gently for 4 seconds · Exhale slowly for 6 seconds
+            </div>
+            <p class="text-sm text-[var(--muted-foreground)] prose-measure">
+              A longer exhale lowers caregiver heart rate and vocal tension. In PDA research, quiet adult co-regulation consistently outperforms verbal reasoning during panic.
+            </p>
+          </div>
+          <button type="button" onclick="toggleBreathingDrawer()"
+            class="ctrl-btn min-h-[44px] px-3.5 py-2 rounded-lg border border-[var(--border)] text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+            Close
+          </button>
+        </div>
+      </div>
+
+      <!-- Progressive Drawer B: Accessibility & Sensory Comfort Controls -->
+      <div id="a11y-drawer" class="hidden disclosure-panel rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-0.5">
+            <div class="text-sm font-semibold text-[var(--foreground)]">Sensory &amp; Reading Preferences</div>
+            <div class="text-xs text-[var(--muted-foreground)]">Adjust text scale, line spacing, and motion for easier reading.</div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-font-size" type="button" onclick="toggleLargeFont()" aria-pressed="false"
+              class="ctrl-btn min-h-[40px] px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)]">
+              Larger Text (18px)
+            </button>
+            <button id="btn-line-spacing" type="button" onclick="toggleComfortSpacing()" aria-pressed="false"
+              class="ctrl-btn min-h-[40px] px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)]">
+              Wide Line Spacing
+            </button>
+            <button id="btn-reduce-motion" type="button" onclick="toggleReduceMotion()" aria-pressed="false"
+              class="ctrl-btn min-h-[40px] px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)]">
+              Pause Motion
+            </button>
+            <button id="btn-night-theme" type="button" onclick="toggleNightTheme()" aria-pressed="false"
+              class="hidden ctrl-btn min-h-[40px] px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)]">
+              Night Colors
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Section Tabs + Progressive Disclosure Reading Depth Bar -->
+      <div class="no-print pt-4 border-t border-[var(--card-border)] space-y-3">
+        <!-- Accessible WAI-ARIA Tablist (All 5 tabs visible with zero clipping on desktop, smooth scroll/wrap on mobile) -->
+        <div role="tablist" aria-label="Guide sections" id="main-tablist"
+          class="flex flex-wrap items-center gap-2">
+          <button role="tab" id="tab-now" aria-selected="true" aria-controls="panel-now" tabindex="0"
+            type="button" onclick="switchTab('now')" onkeydown="handleTabKeydown(event, 'now')"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-3.5 py-2 rounded-xl text-sm font-medium">
+            <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>
+            <span>Right Now</span>
+          </button>
+          <button role="tab" id="tab-behavior" aria-selected="false" aria-controls="panel-behavior" tabindex="-1"
+            type="button" onclick="switchTab('behavior')" onkeydown="handleTabKeydown(event, 'behavior')"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-3.5 py-2 rounded-xl text-sm font-medium">
+            <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14c3.5 0 4.5-6 8-6s4.5 8 8 8 2-2 2-2" stroke-linecap="round"/></svg>
+            <span>Behavior</span>
+          </button>
+          <button role="tab" id="tab-diagnosis" aria-selected="false" aria-controls="panel-diagnosis" tabindex="-1"
+            type="button" onclick="switchTab('diagnosis')" onkeydown="handleTabKeydown(event, 'diagnosis')"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-3.5 py-2 rounded-xl text-sm font-medium">
+            <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+            <span>Diagnosis</span>
+          </button>
+          <button role="tab" id="tab-therapy" aria-selected="false" aria-controls="panel-therapy" tabindex="-1"
+            type="button" onclick="switchTab('therapy')" onkeydown="handleTabKeydown(event, 'therapy')"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-3.5 py-2 rounded-xl text-sm font-medium">
+            <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20.5s-7-4.4-7-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7 3.3c0 5.8-7 10.2-7 10.2z" stroke-linejoin="round"/></svg>
+            <span>Therapy &amp; Tools</span>
+          </button>
+          <button role="tab" id="tab-evidence" aria-selected="false" aria-controls="panel-evidence" tabindex="-1"
+            type="button" onclick="switchTab('evidence')" onkeydown="handleTabKeydown(event, 'evidence')"
+            class="ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-3.5 py-2 rounded-xl text-sm font-medium">
+            <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h11a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2V4z"/><path d="M9 8h6M9 12h6M9 16h4" stroke-linecap="round"/></svg>
+            <span>School &amp; Studies</span>
+          </button>
+        </div>
+
+        <!-- Global Detail Level Switch -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <span class="text-xs font-medium text-[var(--muted-foreground)]">Reading depth across all sections:</span>
+          <div class="inline-flex items-center rounded-xl border border-[var(--border)] bg-[var(--background)] p-1 gap-1" role="group" aria-label="Default detail level">
+            <button id="depth-btn-1" type="button" onclick="setGlobalDepth(1)"
+              class="ctrl-btn min-h-[36px] px-3 py-1 rounded-lg text-xs font-medium">
+              Calm Summary
+            </button>
+            <button id="depth-btn-2" type="button" onclick="setGlobalDepth(2)"
+              class="ctrl-btn min-h-[36px] px-3 py-1 rounded-lg text-xs font-medium">
+              + How It Works
+            </button>
+            <button id="depth-btn-3" type="button" onclick="setGlobalDepth(3)"
+              class="ctrl-btn min-h-[36px] px-3 py-1 rounded-lg text-xs font-medium">
+              + Full Studies
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- MAIN WORKSPACE                                                      -->
+    <!-- =================================================================== -->
+    <main id="main-workspace">
+
+      <!-- ================================================================= -->
+      <!-- PANEL 1: RIGHT NOW (CALM, ONE-STEP-AT-A-TIME SITUATION GUIDE)     -->
+      <!-- ================================================================= -->
+      <section role="tabpanel" id="panel-now" aria-labelledby="tab-now" class="space-y-6">
+
+        <!-- Calm At-a-Glance Visual Trio -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+          <button type="button" onclick="switchTab('behavior')"
+            class="ctrl-btn group text-left rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl surface-calm border border-[var(--card-border)] flex items-center justify-center shrink-0 text-[var(--primary)]">
+              <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v3m0 12v3M4.9 4.9l2.1 2.1m10 10l2.1 2.1M3 12h3m12 0h3M4.9 19.1l2.1-2.1m10-10l2.1-2.1"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <div class="space-y-1 min-w-0">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Core Mechanism</div>
+              <div class="text-base font-semibold text-[var(--foreground)] group-hover:text-[var(--primary)]">Panic, Not Defiance</div>
+              <p class="text-xs text-[var(--muted-foreground)]">Everyday requests—even fun ones—trigger nervous-system threat and uncertainty.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="switchTab('diagnosis')"
+            class="ctrl-btn group text-left rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl surface-calm border border-[var(--card-border)] flex items-center justify-center shrink-0 text-[var(--primary)]">
+              <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12h8M8 8.5h5M8 15.5h6" stroke-linecap="round"/></svg>
+            </div>
+            <div class="space-y-1 min-w-0">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Clinical Status</div>
+              <div class="text-base font-semibold text-[var(--foreground)] group-hover:text-[var(--primary)]">Profile Inside Autism</div>
+              <p class="text-xs text-[var(--muted-foreground)]">Not a standalone DSM-5-TR or ICD-11 code; school help follows need, not labels.</p>
+            </div>
+          </button>
+
+          <button type="button" onclick="switchTab('therapy')"
+            class="ctrl-btn group text-left rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 flex items-start gap-3.5">
+            <div class="w-10 h-10 rounded-xl surface-calm border border-[var(--card-border)] flex items-center justify-center shrink-0 text-[var(--primary)]">
+              <svg aria-hidden="true" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 14l3 3 7-8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="9"/></svg>
+            </div>
+            <div class="space-y-1 min-w-0">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">What Helps Most</div>
+              <div class="text-base font-semibold text-[var(--foreground)] group-hover:text-[var(--primary)]">Lower Load &amp; Partner</div>
+              <p class="text-xs text-[var(--muted-foreground)]">Sticker charts and ultimatums escalate panic; indirect choices and novelty calm it.</p>
+            </div>
+          </button>
+        </div>
+
+        <!-- Step 1: Choose What Is Happening Right Now -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-7 space-y-6">
+          <div class="space-y-1">
+            <h2 class="text-xl font-semibold text-[var(--foreground)]">What is happening with your child right now?</h2>
+            <p class="text-sm text-[var(--muted-foreground)]">Tap a moment below. You will see one calm phrase swap first, with extra steps tucked underneath.</p>
+          </div>
+
+          <div id="scenario-buttons" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3" role="radiogroup" aria-label="Select current moment">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Focused Progressive Action Card -->
+          <div id="scenario-detail" aria-live="polite">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- PANEL 2: BEHAVIORAL PROFILE & INTERACTIVE NERVOUS-SYSTEM WAVE     -->
+      <!-- ================================================================= -->
+      <section role="tabpanel" id="panel-behavior" aria-labelledby="tab-behavior" class="hidden space-y-6">
+        <div class="space-y-1.5">
+          <h2 class="text-2xl font-semibold text-[var(--foreground)]">How PDA Shows Up in a Child's Nervous System</h2>
+          <p class="text-[0.95rem] text-[var(--muted-foreground)] prose-measure">
+            What looks on the surface like sudden stubbornness or bossiness is a predictable escalation wave when a child senses they are losing control over the next few minutes.
+          </p>
+        </div>
+
+        <!-- Interactive SVG Window-of-Tolerance Wave Diagram -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-semibold text-[var(--foreground)]">Interactive Nervous-System Wave</h3>
+              <p class="text-sm text-[var(--muted-foreground)]">Select any stage along the curve to compare what adults see outside with what your child feels inside.</p>
+            </div>
+          </div>
+
+          <!-- Custom Responsive SVG Curve (Fits 100% width on phone & desktop with zero horizontal scrolling) -->
+          <div class="w-full rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-3 sm:p-4">
+            <svg id="wave-svg" viewBox="0 0 380 115" class="w-full max-h-[185px] h-auto" role="img" aria-label="Nervous system escalation curve across five stages from Regulated Safety to Shutdown">
+              <!-- Soft safe window band -->
+              <rect x="10" y="74" width="360" height="34" rx="7" fill="var(--success)" fill-opacity="0.10" />
+              <text x="190" y="100" text-anchor="middle" fill="var(--muted-foreground)" font-size="13">Safe Window of Tolerance</text>
+
+              <!-- Smooth escalation & dorsal drop curve -->
+              <path d="M 42 88 C 82 86, 98 68, 118 62 C 145 55, 170 42, 192 36 C 220 29, 245 18, 268 20 C 298 22, 318 68, 342 80"
+                fill="none" stroke="var(--primary)" stroke-width="3" stroke-linecap="round" />
+
+              <!-- Stage Nodes rendered dynamically by JS so active stage glows -->
+              <g id="wave-svg-nodes"></g>
+            </svg>
+          </div>
+
+          <!-- Accessible Keyboard Pill Selector synced with SVG -->
+          <div id="ladder-steps" class="grid grid-cols-2 sm:grid-cols-5 gap-2" role="tablist" aria-label="Escalation wave stages">
+            <!-- Populated by JS -->
+          </div>
+
+          <!-- Stage Comparison Readout -->
+          <div id="ladder-detail" aria-live="polite" class="rounded-xl border border-[var(--card-border)] surface-calm p-4 sm:p-5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Visual Research Snapshot: School Retention & Age Trajectory -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">School Strain (Gore Langton &amp; Frederickson, 2016)</div>
+            <div class="flex items-baseline justify-between">
+              <div class="text-2xl font-semibold text-[var(--foreground)]">48% in Mainstream</div>
+              <span class="text-xs text-[var(--muted-foreground)]">Survey of n = 42 families</span>
+            </div>
+            <div class="w-full h-3 rounded-full bg-[var(--background)] border border-[var(--card-border)] overflow-hidden flex" role="img" aria-label="48 percent attending mainstream school, 52 percent out of mainstream or placement breakdown">
+              <div style="width: 48%; background: var(--chart-1);"></div>
+              <div style="width: 52%; background: var(--chart-3); opacity: 0.45;"></div>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              More than half experienced exclusion, placement breakdown, or home education when rigid classroom compliance plans clashed with panic-driven avoidance.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Age Trajectory (Gillberg et al., 2015 Faroe Study)</div>
+            <div class="flex items-baseline justify-between">
+              <div class="text-2xl font-semibold text-[var(--foreground)]">18% → 2% Full Criteria</div>
+              <span class="text-xs text-[var(--muted-foreground)]">n = 50 autistic cohort</span>
+            </div>
+            <div class="space-y-1.5 text-xs">
+              <div class="flex items-center gap-2">
+                <span class="w-24 text-[var(--muted-foreground)]">Childhood</span>
+                <div class="flex-1 h-2.5 rounded-full bg-[var(--background)] overflow-hidden"><div style="width: 18%; background: var(--chart-2);" class="h-full rounded-full"></div></div>
+                <span class="w-14 text-right font-medium text-[var(--foreground)]">9 of 50</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-24 text-[var(--muted-foreground)]">Ages 15–24</span>
+                <div class="flex-1 h-2.5 rounded-full bg-[var(--background)] overflow-hidden"><div style="width: 3%; background: var(--success);" class="h-full rounded-full"></div></div>
+                <span class="w-14 text-right font-medium text-[var(--foreground)]">1 of 50</span>
+              </div>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)]">
+              In this small population sample, outward demand-avoidance traits often softened or shifted as young people matured and gained adult autonomy.
+            </p>
+          </div>
+        </div>
+
+        <!-- 6 Progressive-Disclosure Behavioral Research Cards -->
+        <div class="space-y-3" id="behavior-cards">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- PANEL 3: DIAGNOSIS, DIFFERENTIAL & SCREENING                      -->
+      <!-- ================================================================= -->
+      <section role="tabpanel" id="panel-diagnosis" aria-labelledby="tab-diagnosis" class="hidden space-y-6">
+        <div class="space-y-1.5">
+          <h2 class="text-2xl font-semibold text-[var(--foreground)]">Diagnostic Status, Overlapping Conditions &amp; Questionnaires</h2>
+          <p class="text-[0.95rem] text-[var(--muted-foreground)] prose-measure">
+            Clinicians cannot issue a standalone medical diagnosis of PDA because it is absent from DSM-5-TR and ICD-11. Yet both critics and proponents agree the child's distress is real and requires tailored support.
+          </p>
+        </div>
+
+        <!-- Visual Survey Breakdown (PDA Society n=921 & Dec 2026 NHS Audit) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">English NHS / Council Positions (Dec 2026 Audit)</div>
+            <div class="text-xl font-semibold text-[var(--foreground)]">10 of 12 Place PDA Inside Autism</div>
+            <div class="grid grid-cols-3 gap-2 pt-1 text-center">
+              <div class="rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-2.5">
+                <div class="text-lg font-semibold text-[var(--foreground)]">0</div>
+                <div class="text-xs text-[var(--muted-foreground)]">Standalone Disorder</div>
+              </div>
+              <div class="rounded-xl border border-[var(--card-border)] surface-calm p-2.5">
+                <div class="text-lg font-semibold text-[var(--primary)]">10</div>
+                <div class="text-xs text-[var(--muted-foreground)]">Autism Profile</div>
+              </div>
+              <div class="rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-2.5">
+                <div class="text-lg font-semibold text-[var(--foreground)]">2</div>
+                <div class="text-xs text-[var(--muted-foreground)]">Avoid Label</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 space-y-3">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Newest US Psychometric Tool (DAAQ · Nov 2026)</div>
+            <div class="text-xl font-semibold text-[var(--foreground)]">36 Items Across 3 Validated Factors</div>
+            <div class="space-y-1.5 text-xs pt-0.5">
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--foreground)] font-medium">Behavioral Expression (autonomy, equalizing, panic)</span>
+                <span class="text-[var(--muted-foreground)]">20 items</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--foreground)] font-medium">Basic Needs Impact (eating, sleeping, hygiene)</span>
+                <span class="text-[var(--muted-foreground)]">10 items</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-[var(--foreground)] font-medium">Toileting Impact</span>
+                <span class="text-[var(--muted-foreground)]">6 items</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Progressive Disclosure Diagnostic Findings -->
+        <div id="diagnosis-cards" class="space-y-3">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Side-by-Side Differential Comparison Cards (Mobile-Friendly Cards, Not Cramped Wide Tables!) -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div class="space-y-1">
+            <h3 class="text-lg font-semibold text-[var(--foreground)]">How PDA Differs From Look-Alike Diagnoses</h3>
+            <p class="text-sm text-[var(--muted-foreground)]">Select a condition to compare why similar outward behaviors need very different support.</p>
+          </div>
+
+          <div id="diff-tabs" class="flex flex-wrap gap-2" role="tablist" aria-label="Compare overlapping conditions">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="diff-content" aria-live="polite" class="space-y-3 pt-1">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Published Assessment Instruments -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div class="space-y-1">
+            <h3 class="text-lg font-semibold text-[var(--foreground)]">Research &amp; Clinical Questionnaires</h3>
+            <p class="text-sm text-[var(--muted-foreground)]">None of these questionnaires can diagnose PDA on its own; clinicians use them alongside a full developmental history.</p>
+          </div>
+          <div id="instrument-list" class="space-y-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- PANEL 4: THERAPY FINDINGS & INTERACTIVE DAILY TOOLS               -->
+      <!-- ================================================================= -->
+      <section role="tabpanel" id="panel-therapy" aria-labelledby="tab-therapy" class="hidden space-y-6">
+        <div class="space-y-1.5">
+          <h2 class="text-2xl font-semibold text-[var(--foreground)]">Therapeutic Evidence &amp; Practical Parent Tools</h2>
+          <p class="text-[0.95rem] text-[var(--muted-foreground)] prose-measure">
+            While zero randomized controlled trials exist specifically for PDA yet, pilot data and clinical consensus point in the same direction: lowering demand pressure, adding novelty, and co-regulating outperform reward-and-punishment plans.
+          </p>
+        </div>
+
+        <!-- Visual Chart: What Parents Rated Most vs Least Helpful in the 2025/2026 US Pilot -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">First US Parent-Training Pilot · Carlozzi et al. (2025/2026, n=60 follow-up)</div>
+              <h3 class="text-lg font-semibold text-[var(--foreground)] mt-0.5">What Actually Helped at Home (and What Fell Flat)</h3>
+            </div>
+            <span class="text-xs text-[var(--muted-foreground)]">10 of 13 parent quality-of-life domains improved (p &lt; 0.05)</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+            <div class="rounded-xl border surface-safe p-4 space-y-2.5">
+              <div class="font-semibold text-[var(--foreground)] flex items-center gap-2">
+                <svg aria-hidden="true" class="w-4 h-4 text-[var(--success)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Practiced &amp; Rated Most Helpful (&ge;70% of parents)</span>
+              </div>
+              <ul class="space-y-1.5 text-sm text-[var(--foreground)]">
+                <li><strong>1. Lowering demands</strong> — stripping back non-safety rules during high stress.</li>
+                <li><strong>2. Novelty &amp; playfulness</strong> — changing routines before they turn into traps.</li>
+                <li><strong>3. Quiet co-regulation</strong> — steadying your own tone and presence first.</li>
+              </ul>
+            </div>
+
+            <div class="rounded-xl border surface-amber p-4 space-y-2.5">
+              <div class="font-semibold text-[var(--foreground)] flex items-center gap-2">
+                <svg aria-hidden="true" class="w-4 h-4 text-[var(--warning)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M12 8v4.5M12 16h.01" stroke-linecap="round"/></svg>
+                <span>Least Adopted or Helpful in Real Family Life</span>
+              </div>
+              <ul class="space-y-1.5 text-sm text-[var(--foreground)]">
+                <li><strong>Talking to the child to "name their threat response" (30%)</strong> — verbal coaching mid-stress rarely helped.</li>
+                <li><strong>Repeating caregiver mantras (45%)</strong> &amp; <strong>daily indicator tracking logs (55%)</strong>.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Tool 1: Calm Phrase Translator -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div class="space-y-1">
+            <h3 class="text-lg font-semibold text-[var(--foreground)]">Phrase Translator: Softening Everyday Requests</h3>
+            <p class="text-sm text-[var(--muted-foreground)]">Choose a daily sticking point to swap commanding language for autonomy-safe phrasing.</p>
+          </div>
+          <div id="translator-topics" class="flex flex-wrap gap-2" role="tablist" aria-label="Daily flashpoints">
+            <!-- Populated by JS -->
+          </div>
+          <div id="translator-output" aria-live="polite" class="pt-1">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Interactive Tool 2: Cumulative Demand Budget Meter -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <h3 class="text-lg font-semibold text-[var(--foreground)]">Today's Nervous-System Load Check</h3>
+              <p class="text-sm text-[var(--muted-foreground)]">Tap what your child is carrying today to calibrate how many requests their nervous system can realistically hold.</p>
+            </div>
+            <button type="button" onclick="resetLoadChecks()"
+              class="ctrl-btn min-h-[40px] self-start sm:self-auto px-3.5 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--foreground)]">
+              Clear All
+            </button>
+          </div>
+
+          <div id="load-checklist" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <!-- Populated by JS -->
+          </div>
+
+          <div id="load-readout" aria-live="polite" class="rounded-xl border border-[var(--card-border)] p-4 sm:p-5 space-y-2.5">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Progressive Disclosure Therapy Cards -->
+        <div class="space-y-3" id="therapy-cards">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- PANEL 5: SCHOOL BRIEF & VERIFIED STUDY LIBRARY                    -->
+      <!-- ================================================================= -->
+      <section role="tabpanel" id="panel-evidence" aria-labelledby="tab-evidence" class="hidden space-y-6">
+
+        <!-- Printable / Copyable 1-Page School & Clinician Brief -->
+        <div class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <h2 class="text-xl font-semibold text-[var(--foreground)]">1-Page School &amp; Clinician Accommodation Brief</h2>
+              <p class="text-sm text-[var(--muted-foreground)]">Ready to copy or print for teachers, IEP / 504 meetings, SENCos, or pediatricians.</p>
+            </div>
+            <div class="no-print flex flex-wrap items-center gap-2 shrink-0">
+              <button id="toggle-brief-btn" type="button" onclick="toggleSchoolBrief()"
+                aria-expanded="false" aria-controls="school-brief-body"
+                class="ctrl-btn min-h-[44px] px-4 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-sm font-medium text-[var(--foreground)]">
+                Preview Brief
+              </button>
+              <button id="copy-brief-btn" type="button" onclick="copySchoolBrief()"
+                class="ctrl-btn min-h-[44px] px-4 py-2 rounded-xl bg-[var(--primary)] text-[var(--primary-foreground)] text-sm font-semibold">
+                Copy for School
+              </button>
+            </div>
+          </div>
+
+          <div id="copy-status" class="sr-only" aria-live="polite"></div>
+
+          <div id="school-brief-body" class="hidden disclosure-panel rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-5 space-y-4 text-sm">
+            <div class="border-b border-[var(--card-border)] pb-3">
+              <div class="text-base font-semibold text-[var(--foreground)]">Functional Support Summary: Extreme Demand Avoidance (PDA Profile)</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">For Educators, IEP / 504 Teams, SENCos, and Pediatric Clinicians</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="space-y-1.5">
+                <div class="font-semibold text-[var(--foreground)]">1. Clinical &amp; Legal Framing</div>
+                <p class="text-[var(--muted-foreground)]">
+                  Pathological Demand Avoidance (PDA) describes an anxiety- and uncertainty-driven resistance to everyday requests, documented clinically as a behavioral profile (most commonly within Autism Spectrum Disorder) rather than a standalone DSM-5-TR or ICD-11 code. Both US education law (IDEA / Section 504) and UK SEND law (Children and Families Act 2014 s.36(8)) base accommodations on documented functional need, never on having a standalone PDA code.
+                </p>
+              </div>
+              <div class="space-y-1.5">
+                <div class="font-semibold text-[var(--foreground)]">2. Why Point Charts &amp; Sanctions Backfire</div>
+                <p class="text-[var(--muted-foreground)]">
+                  Token boards, public praise, detention warnings, and compliance ultimatums heighten intolerance of uncertainty and loss of autonomy (Stuart et al., 2020; Carlozzi et al., 2025). Escalation or shutdown is an involuntary panic reaction. Children who mask compliance all day at school often experience severe nervous-system collapse immediately after pickup.
+                </p>
+              </div>
+              <div class="space-y-1.5">
+                <div class="font-semibold text-[var(--foreground)]">3. Practical Classroom Accommodations</div>
+                <ul class="list-disc pl-5 space-y-1 text-[var(--muted-foreground)]">
+                  <li>Swap direct commands for declarative information or side-by-side collaboration.</li>
+                  <li>Offer genuine choices over task order, output format, or workspace.</li>
+                  <li>Provide a non-punitive quiet exit pass before sensory or demand panic peaks.</li>
+                  <li>Reduce timed tests and homework volume during cumulative fatigue or burnout.</li>
+                </ul>
+              </div>
+              <div class="space-y-1.5">
+                <div class="font-semibold text-[var(--foreground)]">4. Key Peer-Reviewed Citations</div>
+                <ul class="list-disc pl-5 space-y-1 text-xs text-[var(--muted-foreground)]">
+                  <li>NICE Clinical Guideline CG128 (Autism under 19s: demand-avoidant behavior sign).</li>
+                  <li>Gore Langton &amp; Frederickson (2016), <em>J. Res. Spec. Educ. Needs</em> — 48% mainstream retention.</li>
+                  <li>Stuart et al. (2020), <em>Child Adolesc. Ment. Health</em> — intolerance of uncertainty driver.</li>
+                  <li>Carlozzi et al. (2025/2026), <em>Pediatric Investigation</em> (PMC13291439) — low-demand &amp; co-regulation pilot.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filterable Primary Research Library -->
+        <div class="space-y-4">
+          <div class="space-y-1">
+            <h2 class="text-xl font-semibold text-[var(--foreground)]">15 Peer-Reviewed Studies &amp; Practice Guidelines (2003–2026)</h2>
+            <p class="text-sm text-[var(--muted-foreground)]">Every claim in this app traces to a primary source below, paired honestly with its sample size and study limits.</p>
+          </div>
+
+          <div class="no-print flex flex-wrap items-center gap-2" role="group" aria-label="Filter studies by topic">
+            <button type="button" onclick="filterStudies('all')" id="study-filter-all" class="ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium">All (15)</button>
+            <button type="button" onclick="filterStudies('diagnostic')" id="study-filter-diagnostic" class="ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium">Diagnostic &amp; Reviews</button>
+            <button type="button" onclick="filterStudies('behavioral')" id="study-filter-behavioral" class="ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium">Behavioral &amp; Trajectory</button>
+            <button type="button" onclick="filterStudies('measurement')" id="study-filter-measurement" class="ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium">Questionnaires</button>
+            <button type="button" onclick="filterStudies('therapeutic')" id="study-filter-therapeutic" class="ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium">Therapy &amp; School</button>
+          </div>
+
+          <div id="study-list" class="space-y-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="border-t border-[var(--border)] pt-5 pb-8 text-xs text-[var(--muted-foreground)] flex flex-col sm:flex-row justify-between gap-2">
+      <span>Synthesized from peer-reviewed clinical literature through December 2026. Educational resource, not medical diagnosis.</span>
+      <span>Keyboard accessible · Use Left/Right arrows on tabs and Enter/Space on any card to unfold details.</span>
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================================
+    // STATE & ACCESSIBILITY PREFERENCES
+    // =========================================================================
+    const tabOrder = ['now', 'behavior', 'diagnosis', 'therapy', 'evidence'];
+    let activeTab = 'now';
+    let globalDepth = 1;
+    let activeScenarioId = 'stuck';
+    let scenarioStepDepth = 1;
+    let activeLadderIdx = 1;
+    let activeDiffId = 'odd';
+    let activeTranslatorIdx = 0;
+    let activeStudyFilter = 'all';
+
+    let breathingOpen = false;
+    let breathingTimer = null;
+    let a11yOpen = false;
+    let largeFont = false;
+    let comfortSpacing = false;
+    let reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const cardDepthOverrides = {};
+    const openInstruments = {};
+    const openStudies = {};
+    const activeLoadItems = new Set([1]);
+
+    // =========================================================================
+    // DATASETS (VERIFIED CLINICAL & RESEARCH SOURCES THROUGH DEC 2026)
+    // =========================================================================
+    const scenarios = [
+      {
+        id: 'stuck',
+        title: 'Everyday Request Stuck',
+        subtitle: 'Shoes, teeth, getting in the car',
+        icon: '<path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>',
+        calmHeadline: 'Pause for ten seconds and remove the command verb—hand timing or choice back to your child.',
+        insteadOf: '"Put your shoes on right now, we are already late."',
+        trySaying: '"I am tossing your shoes in my bag in case the pavement feels cold when we get there."',
+        immediate: [
+          'Stop repeating the request; each repeat adds threat load.',
+          'Check whether this is true health or safety. If not, bend how or when it happens.',
+          'Work side-by-side or offer information instead of an instruction.'
+        ],
+        whyItWorks: 'Direct imperatives make the next few minutes feel controlled by someone else, spiking intolerance of uncertainty. Removing urgency lets your child keep authorship over their body.',
+        afterCalm: 'Notice if hidden micro-demands stacked up earlier (scratchy clothes, rushed breakfast, abrupt screen cutoff) and trim one step tomorrow morning.',
+        receipt: 'Stuart et al. (2020, Child Adolesc. Ment. Health, doi:10.1111/camh.12336) on intolerance of uncertainty; PDA Society PANDA Guidance (2022–2026); Carlozzi et al. (2025, PMC13291439).'
+      },
+      {
+        id: 'escalating',
+        title: 'Panic / Fight-or-Flight',
+        subtitle: 'Shouting, throwing, bolting',
+        icon: '<path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" stroke-linejoin="round"/>',
+        calmHeadline: 'Respond to an outburst like a panic attack—quiet your voice, slow down, and drop all warnings.',
+        insteadOf: '"Stop screaming right now or you lose screen time tonight!"',
+        trySaying: '"You are not in trouble. I am staying quiet over here while your body settles."',
+        immediate: [
+          'Drop eye-contact pressure, turn slightly sideways, and leave an unblocked doorway.',
+          'Move siblings or breakable items away calmly without lecturing.',
+          'Cut spoken words by 90%—do not explain or name their threat response mid-panic.'
+        ],
+        whyItWorks: 'During sympathetic nervous-system flood, consequence threats feel like an escalating attack. In the 2025 US parent pilot, quiet co-regulation ranked among the top supports while naming the threat response aloud helped only 30% of families.',
+        afterCalm: 'Give 45–90 minutes of quiet recovery before talking. Save joint problem-solving for a calm afternoon.',
+        receipt: 'Stuart et al. (2020) finding anxiety mediates meltdown; Carlozzi et al. (2025, Pediatric Investigation, PMC13291439, n=60 follow-up).'
+      },
+      {
+        id: 'shutdown',
+        title: 'Freeze / Body Shutdown',
+        subtitle: '"My legs won\'t move", silent, under blankets',
+        icon: '<path d="M12 3v18M5.5 7.5l13 9M18.5 7.5l-13 9" stroke-linecap="round"/>',
+        calmHeadline: 'Take eyes and speech pressure off—offer silent, zero-demand comfort nearby.',
+        insteadOf: '"Come on, I saw you running around ten minutes ago—get up."',
+        trySaying: '"Zero rush. Tap the pillow once if you want water, or just rest."',
+        immediate: [
+          'Cancel or delay the next scheduled transition aloud so your child hears the pressure drop.',
+          'Offer physical bridges (straw cup, cozy blanket, or two-word sticky note) without expecting eye contact.',
+          'Stay regulated nearby or in the next room depending on whether closeness comforts or crowds them.'
+        ],
+        whyItWorks: 'Skill capacity fluctuates sharply with autonomic load. Dorsal freeze temporarily blocks speech and motor initiation even for skills your child normally does with ease.',
+        afterCalm: 'Re-enter gently through a low-demand special interest (playing an audiobook or sitting quietly nearby) without asking "What was wrong?"',
+        receipt: 'Carlozzi et al. (2025, PMC13291439; Nov 2026 DAAQ study, PLoS ONE, N=707, doi:10.1371/journal.pone.0345827) documenting involuntary freeze and shutdown states.'
+      },
+      {
+        id: 'basicneeds',
+        title: 'Food, Sleep, Bath, or Toilet Blocked',
+        subtitle: 'Refusing basic bodily care',
+        icon: '<path d="M12 21a7 7 0 0 0 7-7c0-4.2-7-11-7-11S5 9.8 5 14a7 7 0 0 0 7 7z" stroke-linejoin="round"/>',
+        calmHeadline: 'Use silent, zero-commentary access—separate survival care from table rules or reminders.',
+        insteadOf: '"You haven\'t eaten since breakfast—come sit at the table and eat three bites."',
+        trySaying: '[Set a plate of safe snacks beside them during a favorite show or game and walk away without speaking.]',
+        immediate: [
+          'Stop prompting bodily cues ("Do you need to pee?").',
+          'Pair difficult care with absorbing distraction or novelty (audiobook in the bathroom, warm washcloth wipe instead of full bath).',
+          'Keep safe, predictable foods reachable without asking permission.'
+        ],
+        whyItWorks: 'Hunger, bladder fullness, and sleepiness act as internal biological demands. Adding an adult verbal reminder doubles the demand load and triggers shut-off.',
+        afterCalm: 'Check with your pediatrician for sensory pain, constipation, or sleep-phase shifts alongside low-demand accommodations.',
+        receipt: 'Carlozzi et al. (Nov 2026, PLoS ONE, N=707, doi:10.1371/journal.pone.0345827) factor analysis confirming Basic Needs (10 items) and Toileting (6 items) as distinct impairment domains.'
+      },
+      {
+        id: 'afterschool',
+        title: 'After-School Masking Crash',
+        subtitle: '"Great at school", explosive at 3:30 PM',
+        icon: '<path d="M3 10.5L12 4l9 6.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z" stroke-linejoin="round"/>',
+        calmHeadline: 'Make the first hour home a question-free sanctuary—snack ready, zero chores, zero quiz.',
+        insteadOf: '"Your teacher said you cooperated all day—why are you taking it out on us?"',
+        trySaying: '"Glad you are back. Smoothie is on the table; I will be in the kitchen whenever you want company."',
+        immediate: [
+          'Skip "How was your day?" and backpack checks at pickup.',
+          'Buffer siblings apart for 45–60 minutes ("equalizing" often targets siblings first).',
+          'Drop evening homework when post-school crashes signal nervous-system depletion.'
+        ],
+        whyItWorks: 'Fawning and masking compliance for six hours drains every drop of self-regulation. Home is safe enough for the mask to fall—often triggering equalizing behavior to reclaim lost control.',
+        afterCalm: 'Keep a simple 2-week log of after-school crashes to show teachers that daytime masking hides unsustainable school strain.',
+        receipt: 'Gore Langton & Frederickson (2016, n=42, doi:10.1111/1471-3802.12081); DAAQ masking & equalizing item constructs (Carlozzi et al., 2026, PLoS ONE).'
+      },
+      {
+        id: 'wanted',
+        title: 'Refusing a Favorite Activity',
+        subtitle: 'Backing out of a party, outing, or game',
+        icon: '<path d="M12 2l2.9 6.1L22 9l-5 4.8 1.2 6.9L12 17.5 5.8 20.7 7 13.8 2 9l7.1-.9L12 2z" stroke-linejoin="round"/>',
+        calmHeadline: 'Take away the pressure to enjoy it—give a real, guilt-free exit door.',
+        insteadOf: '"You asked for this trip all week! Don\'t spoil it now."',
+        trySaying: '"Zero obligation to stay. We can drive over, look from the car, and head straight home if you want."',
+        immediate: [
+          'Stop trying to persuade them how fun it will be.',
+          'Offer a 5-minute trial with an unconditional exit pass.',
+          'On future outings, keep multi-day countdown talk quiet if anticipation reliably spikes avoidance.'
+        ],
+        whyItWorks: 'Excitement and internal pressure ("I want this to go right") register as physiological uncertainty in the body. Knowing they can leave at any second restores safety.',
+        afterCalm: 'Treat skipped outings as nervous-system pacing rather than wasted effort; pressure-free exits make future attempts easier.',
+        receipt: 'Newson et al. (2003, Arch. Dis. Child., n=150); PDA Society Practice Guidance (2022) identifying avoidance of desired activities as a hallmark feature.'
+      }
+    ];
+
+    const ladderStages = [
+      {
+        x: 42, y: 88, num: '1',
+        level: '1 · Safe',
+        name: 'Regulated Autonomy',
+        outside: 'Playful, affectionate, curious, deeply absorbed in pretend play, people, or a chosen interest.',
+        inside: 'Window of tolerance open. Nervous system detects safety and self-direction.',
+        parentMove: 'Enjoy low-demand connection without slipping extra chores or quiz questions into the calm.'
+      },
+      {
+        x: 118, y: 62, num: '2',
+        level: '2 · Deflect',
+        name: 'Social Avoidance',
+        outside: 'Changing the subject, charming humor, negotiating every word, fanciful excuses ("I can\'t, my hands turned into paws").',
+        inside: 'Early threat flare. Child uses verbal fluency creatively to dodge losing control before panic hits.',
+        parentMove: 'Read excuses as an early distress signal—join the humor or soften the request right here.'
+      },
+      {
+        x: 192, y: 36, num: '3',
+        level: '3 · Equalize',
+        name: 'Equalizing Control',
+        outside: 'Bossing siblings or parents, policing fairness, undoing a step they just completed, sharp mood flips.',
+        inside: 'Tolerance narrowing fast. Attempting to regain relational balance after feeling directed or cornered.',
+        parentMove: 'Step out of power struggles. Hand over real authorship ("You choose the order") and cut extra demands.'
+      },
+      {
+        x: 268, y: 20, num: '4',
+        level: '4 · Panic',
+        name: 'Fight or Flight',
+        outside: 'Yelling, running, ripping paper, verbal shock tactics, throwing or hitting when trapped.',
+        inside: 'Full sympathetic panic flood. Reasoning brain is offline; pressure multiplies terror.',
+        parentMove: 'Physical safety and quiet low-arousal presence only. Zero threats, countdowns, or lectures.'
+      },
+      {
+        x: 342, y: 80, num: '5',
+        level: '5 · Deplete',
+        name: 'Freeze & Burnout',
+        outside: 'Silent, immobile, hiding under covers, unable to attend school or manage eating, washing, or toileting.',
+        inside: 'Dorsal vagal shutdown or cumulative burnout after prolonged nervous-system overload.',
+        parentMove: 'Sanctuary recovery: drop all non-safety expectations, provide silent snack/rest access, pause school pressure.'
+      }
+    ];
+
+    const behaviorFindings = [
+      {
+        id: 'b1',
+        title: 'Everyday & Self-Chosen Demand Resistance',
+        summary: 'Children resist ordinary daily expectations—including activities they love—when a request feels externally controlled or inescapable.',
+        mechanism: 'Demands include both external prompts ("put on your coat", praise that implies "keep doing that", fixed schedules) and internal expectations (hunger, bladder signals, wanting a drawing to look right). Once a favorite routine becomes expected by others, it can flip into a demand.',
+        receipt: 'VERIFIED: Newson, Le Maréchal & David (2003), Archives of Disease in Childhood (n=150 clinical referrals, doi:10.1136/adc.88.7.595); PDA Society Practice Guidance (Jan 2022, 12-clinician consensus).'
+      },
+      {
+        id: 'b2',
+        title: 'Intolerance of Uncertainty Drives Avoidance; Anxiety Drives Meltdowns',
+        summary: 'Not knowing or controlling what happens in the next few minutes triggers avoidance strategies, while peaking anxiety tips into meltdown.',
+        mechanism: 'Stuart et al. (2020) modeled intolerance of uncertainty (IU) alongside anxiety in children and teens. IU predicted every measured avoidance behavior (social deflection, controlling behavior, fantasy retreat), whereas acute anxiety specifically mediated full meltdowns. Later clinic work shows standard anxiety questionnaires do not capture every child uniformly.',
+        receipt: 'VERIFIED: Stuart, Grahame, Honey & Freeston (2020), Child Adolesc. Ment. Health (doi:10.1111/camh.12336). CONTRASTING CLINIC DATA: Lack, Hollocks, Baird et al. (Oct 2026), Autism Research (n=63 referrals, doi:10.1002/aur.70384) found standard anxiety scale totals did not correlate directly with EDA-Q scores.'
+      },
+      {
+        id: 'b3',
+        title: '"Surface Sociability" & Strategic Deflection (Not Malice)',
+        summary: 'Fluent eye contact, conversation, and clever excuses often mask deeper social-processing and sensory strain, leading adults to mislabel panic as manipulation.',
+        mechanism: 'In-depth clinical interviews with 26 families (O\'Nions et al., 2017) found avoidance looked strategic—distracting adults, negotiating, making excuses—because verbal deflection is the child\'s fastest tool to ward off uncertainty and panic, not because of calculated cruelty.',
+        receipt: 'VERIFIED: Newson et al. (2003); O\'Nions, Viding et al. (2017), Child Adolesc. Ment. Health (n=26 interviews, doi:10.1111/camh.12242).'
+      },
+      {
+        id: 'b4',
+        title: 'Role-Play, Personas & Psychological Distance',
+        summary: 'Adopting a persona (cat, superhero, teacher) softens authority threat for many children, though clinicians note this trait is common rather than universal.',
+        mechanism: 'Acting inside a borrowed role buffers the vulnerability of being directed as oneself—a child paralyzed by "Time to brush teeth" may happily allow "a dinosaur dental check." Newson observed roughly equal numbers of boys and girls (~1:1) using rich pretend strategies.',
+        receipt: 'VERIFIED: Newson et al. (2003, n=150); PDA Society Practice Guidance (Jan 2022, v1.1: role-play noted as frequent but non-essential).'
+      },
+      {
+        id: 'b5',
+        title: 'Basic Survival Needs & Toileting Shutdown',
+        summary: 'Cumulative nervous-system stress can block eating, sleeping, washing, and toileting—even years after a child mastered those skills.',
+        mechanism: 'Older scales (EDA-Q/EDA-8) did not measure basic-needs disruption. In November 2026, psychometric testing across 707 families confirmed that Basic Needs (eating, sleeping, hygiene) and Toileting form distinct, reliable clinical impairment factors alongside outward Behavioral Expression.',
+        receipt: 'VERIFIED: Carlozzi, Lai, Lombard et al. (Nov 11, 2026), PLoS ONE 21(11): e0345827 (N=707 caregivers of children aged 4–17, doi:10.1371/journal.pone.0345827).'
+      }
+    ];
+
+    const diagnosisCards = [
+      {
+        id: 'd1',
+        title: 'Official Manuals: Absent as a Standalone Code, Recognized as a Behavior Pattern',
+        summary: 'Neither DSM-5-TR nor ICD-11 lists PDA as an independent disorder, but both ICD-11 and UK NICE guidelines explicitly flag demand avoidance inside autism.',
+        mechanism: 'In ICD-11, the boundary guidance separating Autism Spectrum Disorder (6A02) from Oppositional Defiant Disorder (6C90) notes that prominent demand-avoidant behavior occurs in autistic children. UK NICE Guideline CG128 lists "unusually negative response to the requests of others (demand avoidant behaviour)" as a sign of possible autism across preschool, primary, and secondary ages. The APA January 2026 DSM roadmap announced no standalone PDA entry.',
+        receipt: 'VERIFIED: WHO ICD-11 MMS (6A02 / 6C90 boundary guidance); NICE CG128 Appendix; APA DSM Roadmap (28 Jan 2026); Company & Rotella (July 2026, doi:10.1007/s10803-026-07432-y).'
+      },
+      {
+        id: 'd2',
+        title: 'How Clinicians Word Reports Across Regions',
+        summary: 'Most recognizing services write "Autism Spectrum Disorder with a PDA (or demand-avoidant) profile," while local policies vary widely.',
+        mechanism: 'Australia and 10 of 12 audited English NHS/council areas with published policies (Dec 2026) frame PDA as a profile within autism; US clinics rarely use the PDA label formally but document autonomy- and anxiety-driven avoidance in functional recommendations. In the PDA Society survey (n=921, May 2023), 31% of children had paperwork explicitly naming PDA, 26% implied it, and 43% had neither.',
+        receipt: 'VERIFIED: PDA Society "In Our Words" Report (2024; n=921 self-selected respondents); Family Practice Group English NHS/ICB Audit (7 Dec 2026, 12 areas); Carlozzi et al. (2025, PMC13291439).'
+      },
+      {
+        id: 'd3',
+        title: 'Why Researchers Debate the Construct (2018–2026 Systematic Reviews)',
+        summary: 'Systematic reviews highlight circular parent questionnaires and smooth trait continua, while agreeing families face severe real-world challenges.',
+        mechanism: 'Three empirical limits drive scientific caution: (1) Circularity—Company & Rotella (July 2026) rated all 12 identification studies at high risk of bias because questionnaires derived from Newson\'s paper were tested on parent-identified samples; (2) Smooth continuum—Mårland et al. (Nov 2026, Swedish clinic n=174) found scores spread smoothly with no natural cutoff line between "PDA" and "not PDA"; (3) Diagnostic overlap—Lack et al. (Oct 2026, UK clinic n=63) found similar EDA-Q averages in referrals diagnosed autistic (40.2) versus non-autistic (39.1).',
+        receipt: 'VERIFIED: Green et al. (2018, Lancet Child Adolesc. Health); Kildahl et al. (2021 review of 13 studies, Autism); Haire et al. (2024 review of 22 studies—21 UK, 1 Faroe Islands); Company & Rotella (July 2026); Mårland et al. (Nov 2026, n=174); Lack et al. (Oct 2026, n=63).'
+      }
+    ];
+
+    const differentials = {
+      odd: {
+        name: 'Oppositional Defiant Disorder (ODD)',
+        headline: 'The riskiest misdiagnosis: standard ODD reward-and-consequence training directly intensifies PDA panic.',
+        items: [
+          { label: 'Preferred & fun activities', pda: 'Frequently avoids things they genuinely want to do once expected or praised.', other: 'Rarely avoids desired rewards; resistance targets disliked rules or authority.' },
+          { label: 'Sticker charts & incentives', pda: 'Backfires—feeling steered by a reward chart increases refusal or panic.', other: 'Often responds positively to clear, consistent positive reinforcement.' },
+          { label: 'Social & sensory roots', pda: 'Driven by autonomic panic, sensory load, and uncertainty intolerance.', other: 'Defined by persistent angry/irritable mood and argumentative defiance (ICD-11 6C90).' }
+        ]
+      },
+      autism: {
+        name: 'Classic Autism Presentation',
+        headline: 'Visual schedules and strict routines soothe many autistic children—but can feel like trapping demands in a PDA profile.',
+        items: [
+          { label: 'Strict routines & First/Then boards', pda: 'Fixed schedules quickly feel confining; novelty and flexible options work better.', other: 'Predictable visual schedules and sameness usually lower anxiety.' },
+          { label: 'How avoidance looks', pda: 'Uses fluent social tactics (charm, humor, role-play, negotiation) before panic.', other: 'Avoidance is typically direct (walking away, sensory shutdown) without social deflection.' },
+          { label: 'Rule framing', pda: 'Needs collaborative or depersonalized reasons ("car safety physics").', other: 'Explicit, consistent literal rules are usually reassuring.' }
+        ]
+      },
+      adhd: {
+        name: 'ADHD',
+        headline: 'ADHD often co-occurs; telling dopamine inertia apart from autonomy threat changes how you prompt.',
+        items: [
+          { label: '5-second easy requests', pda: 'Can trigger instant threat refusal solely because someone directed it.', other: 'Friction mainly hits boring, multi-step, or working-memory-heavy tasks.' },
+          { label: 'Timers & verbal reminders', pda: 'Countdown timers and reminders frequently spike panic.', other: 'Friendly timers, external cues, and body-doubling often help launch action.' },
+          { label: 'Co-occurrence', pda: 'High ADHD overlap in clinical cohorts (Mårland et al., 2026); support both together.', other: 'Standard ADHD stimulant/executive supports may still need low-demand delivery.' }
+        ]
+      },
+      anxiety: {
+        name: 'Generalized Anxiety or Trauma',
+        headline: 'Both involve nervous-system threat; developmental history shows how broadly triggers spread.',
+        items: [
+          { label: 'Breadth of triggers', pda: 'Triggered by ordinary micro-requests across all settings from early childhood.', other: 'Centered on specific feared outcomes (evaluation, separation, trauma cues).' },
+          { label: 'CBT exposure ladders', pda: 'Adult-led exposure steps backfire unless 100% child-authored and optional.', other: 'Graduated exposure hierarchies have strong RCT efficacy in classic anxiety.' },
+          { label: 'Shared therapeutic lever', pda: 'Reducing everyday uncertainty (CUES© approach) helps both.', other: 'Emotional safety and co-regulation remain essential foundations.' }
+        ]
+      }
+    };
+
+    const instruments = [
+      {
+        id: 'eda8',
+        name: 'EDA-8 (Extreme Demand Avoidance – 8-Item Caregiver Scale)',
+        meta: 'O\'Nions et al. (2021) · Ages 5–17 · Scored 0–24',
+        quick: 'Current brief research scale measuring outward demand-avoidance severity on a continuum rather than a yes/no cutoff.',
+        details: 'Refined via Item Response Theory in n=334 autistic youth (alpha = 0.90; autistic sample mean = 17.31, SD = 6.41, median = 19). Scores >19 indicate deeper clinical formulation may help.',
+        limits: 'Not a diagnostic test; no validated cutoff; misses internalized masking and basic-needs/toileting shutdown.'
+      },
+      {
+        id: 'daaq',
+        name: 'DAAQ (Demand Avoidance and Autonomy Questionnaire)',
+        meta: 'Carlozzi, Lai et al. (Nov 2026, PLoS ONE) · Ages 4–17 · T-Score (Mean 50, SD 10)',
+        quick: '36-item IRT-calibrated caregiver tool capturing Behavioral Expression (20 items), Basic Needs (10 items), and Toileting (6 items).',
+        details: 'Validated in N=707 US parents with exploratory/confirmatory factor analysis and differential item functioning across age, sex, and schooling.',
+        limits: 'Developed in a self-identified PDA parent community cohort; authors emphasize scores are non-diagnostic.'
+      },
+      {
+        id: 'edaq',
+        name: 'EDA-Q (Original 26-Item Scale) & DISCO 11-Item Clinician Subset',
+        meta: 'O\'Nions et al. (2014, n=326; 2016 DISCO study)',
+        quick: 'Early 26-item parent scale (largely replaced by EDA-8) and an 11-item demand-avoidance cluster inside the clinician-administered DISCO interview.',
+        details: 'EDA-Q showed 0.80 sensitivity / 0.85 specificity separating parent-defined groups; DISCO subset aids developmental history formulation.',
+        limits: 'High circularity and false-positive risk if used outside a full multidisciplinary neurodevelopmental assessment.'
+      }
+    ];
+
+    const phraseTranslations = [
+      {
+        topic: 'Getting Dressed',
+        direct: '"Go put your clothes on right now or we will be late."',
+        declarative: '"It feels brisk outside—your soft hoodie and socks are warming on the chair."',
+        playful: '"Zero chance both sleeves sneak on before I finish pouring my tea..." (only when calm)',
+        why: 'Drops the command verb ("Go put...") so timing and body initiation stay with your child.'
+      },
+      {
+        topic: 'Teeth & Hygiene',
+        direct: '"Brush your teeth before bed—no arguing."',
+        declarative: '"Blue toothbrush is loaded by the sink whenever you are ready, or plain water rinse works tonight."',
+        playful: '"Mouth biology says ten seconds beats sugar bugs—want to lie flat while I do a quick swipe, or solo?"',
+        why: 'Points to biology rather than parental rank and scales sensory effort down on tired nights.'
+      },
+      {
+        topic: 'Screen Transition',
+        direct: '"Turn the tablet off right now. Time is up!"',
+        declarative: '"Letting you know pasta will be ready in about ten minutes—where is your next good save point?"',
+        playful: '"Want to park the character at base camp now, or bring it near the table for five minutes while you land?"',
+        why: 'Protects monotropic focus from a sudden cliff and invites your child to pick the stopping seam.'
+      },
+      {
+        topic: 'Food & Drink',
+        direct: '"Sit down at the table and eat your dinner."',
+        declarative: '"I left warm toast and apple slices on the coffee table in case hunger shows up."',
+        playful: '"Quiet room-service tray drop outside the blanket fort—no tip needed."',
+        why: 'Unbundles social table demands from nourishment when internal hunger cues already feel overwhelming.'
+      },
+      {
+        topic: 'Schoolwork',
+        direct: '"Sit here until these ten math problems are done."',
+        declarative: '"I wonder which two questions look quickest—want me to hold the pencil as your scribe while you call answers?"',
+        playful: '"Let\'s cross off two together and write your teacher a note retiring the other eight for tonight."',
+        why: 'Co-authoring or scribing cuts executive and autonomy strain in half.'
+      },
+      {
+        topic: 'Safety Limit',
+        direct: '"Stop hitting your brother or you\'re grounded!"',
+        declarative: '"I keep both bodies safe—I am bringing your brother into the kitchen with me so you have space here."',
+        playful: '[Skip humor during physical safety moments—use calm movement and minimal words.]',
+        why: 'Holds the boundary through adult action ("I am moving...") instead of demanding self-control from a panicked child.'
+      }
+    ];
+
+    const loadFactors = [
+      { label: 'Short sleep, illness, pain, or growth spurt', weight: 20 },
+      { label: 'Full school day or heavy social masking', weight: 25 },
+      { label: 'Unexpected plan change or unfamiliar place', weight: 20 },
+      { label: 'Sensory friction (noise, seams, heat, crowds)', weight: 15 },
+      { label: 'Three or more transitions stacked today', weight: 15 },
+      { label: 'Big upcoming event (even an exciting one)', weight: 15 }
+    ];
+
+    const therapyApproaches = [
+      {
+        id: 't1',
+        badge: 'First US Pilot Study · 2025/2026',
+        title: 'Low-Demand Parent Accommodation (Paradigm Shift Program® Pilot)',
+        summary: 'In 76 enrolled US parents (60 completing 12-week follow-up), caregiver quality of life improved across 10 of 13 domains and child demand-avoidance traits decreased significantly.',
+        mechanism: 'Focuses on changing the adult environment—lowering cumulative demands, adding novelty, and practicing nervous-system co-regulation—rather than compliance training on the child. Meta-talk ("naming the child\'s threat response" aloud to them) was practiced and found helpful by only 30% of parents.',
+        receipt: 'VERIFIED: Carlozzi, Lombard, Troost et al. (Nov 2025 / June 2026), Pediatric Investigation 10(3):249–257 (PMCID: PMC13291439, doi:10.1002/ped4.70028). Single-arm uncontrolled pilot; self-paid, predominantly White/higher-SES sample; co-author conflict of interest disclosed.'
+      },
+      {
+        id: 't2',
+        badge: 'Clinical Consensus Guide',
+        title: 'PANDA Framework (PDA Society)',
+        summary: 'Five interwoven habits: Prioritise & compromise, Anxiety management, Negotiation & collaboration, Disguise & manage demands, and Adaptation.',
+        mechanism: 'Keep non-negotiables down to ~3 true safety rules; treat outbursts as panic; collaborate side-by-side; soften requests with declarative phrasing or notes (to preserve autonomy, never to trick); and rotate approaches because yesterday\'s working routine can feel like a demand tomorrow.',
+        receipt: 'VERIFIED: PDA Society Practice & "What Helps?" Guidance (2022–2026 multidisciplinary consensus). Not yet evaluated in an independent randomized controlled trial.'
+      },
+      {
+        id: 't3',
+        badge: 'Autism Anxiety Feasibility RCT',
+        title: 'CUES© (Coping with Uncertainty in Everyday Situations)',
+        summary: 'An 8-session parent-mediated program helping autistic children build flexible tolerance around everyday uncertainty—the primary cognitive driver linked to PDA.',
+        mechanism: 'Equips parents to spot subtle uncertainty triggers in daily life and co-build safe, child-led coping experiments without forced compliance.',
+        receipt: 'VERIFIED: Rodgers et al. (2017; 2022 NHS feasibility RCT of N=50 anxious autistic children, PMID: 35790596, PMC10465370: 72% attended 4–8 sessions with strong acceptability). Highlighted by Stuart et al. (2020).'
+      },
+      {
+        id: 't4',
+        badge: 'Relational & Sensory Care',
+        title: 'Collaborative & Proactive Solutions (Plan B) + Low-Arousal + Sensory OT',
+        summary: 'Solves recurring problems calmly with the child outside heat-of-the-moment clashes, paired with sensory-affirming occupational therapy.',
+        mechanism: 'Ross Greene\'s CPS listens first to what makes a task hard for the child, states the adult safety concern plainly, and brainstorms a shared plan neither side feels forced into. Sensory OT addresses interoceptive and sensory overload without compliance contingencies.',
+        receipt: 'VERIFIED: PDA Society Education & Healthcare Practice Guidance (2022–2026); Christie et al. (2012); O\'Nions & Eaton (2020). PDA-specific RCTs remain UNKNOWN.'
+      },
+      {
+        id: 't5',
+        badge: 'High Escalation Risk',
+        title: 'Why Reward Charts, Consequences & Rigid Compliance Plans Backfire',
+        summary: 'Token boards, praise pressure, time-outs, planned ignoring, and rigid ABA compliance drills heighten perceived external control and frequently worsen meltdowns or shutdown.',
+        mechanism: 'Contingencies ("Do X to earn Y") spotlight adult control. Even enthusiastic praise can feel like an expectation to perform again tomorrow, causing some children to undo or destroy what they just accomplished.',
+        receipt: 'VERIFIED: Carlozzi et al. (2025, PMC13291439; 2026, PLoS ONE); O\'Nions et al. (2021) clinical interpretation notes; Gore Langton & Frederickson (2016).'
+      }
+    ];
+
+    const studies = [
+      { id: 's1', cat: 'diagnostic', year: 2003, authors: 'Newson E, Le Maréchal K, David C', journal: 'Arch. Dis. Child. · doi:10.1136/adc.88.7.595', title: 'Pathological demand avoidance syndrome: a necessary distinction within the pervasive developmental disorders', sample: 'n = 150 clinical cases (~1:1 male:female)', finding: 'Defined obsessive everyday demand resistance, surface sociability with social avoidance, rapid mood shifts, and comfort in role-play.', limit: 'Single-clinic descriptive series without blinded control group.' },
+      { id: 's2', cat: 'measurement', year: 2014, authors: 'O\'Nions E, Christie P, Gould J, Viding E, Happé F', journal: 'J. Child Psychol. Psychiatry · doi:10.1111/jcpp.12149', title: 'Development of the Extreme Demand Avoidance Questionnaire (EDA-Q)', sample: 'n = 326 parents (ages 5–17)', finding: 'Built 26-item parent trait scale (sensitivity 0.80, specificity 0.85 against parent-defined groups).', limit: 'Circular group definition via parent report; false-positive risk in general clinics.' },
+      { id: 's3', cat: 'behavioral', year: 2015, authors: 'Gillberg C, Gillberg IC, Thompson L, et al.', journal: 'Eur. Child Adolesc. Psychiatry · doi:10.1007/s00787-014-0647-3', title: 'Extreme ("pathological") demand avoidance in autism: Faroe Islands population study', sample: 'n = 50 autistic 15–24 year olds', finding: '9 of 50 (18%) met childhood PDA criteria; only 1 of 50 (2%) still met full criteria at ages 15–24.', limit: 'Small subgroup (9 childhood cases) with retrospective childhood recall.' },
+      { id: 's4', cat: 'measurement', year: 2016, authors: 'O\'Nions E, Gould J, Christie P, et al.', journal: 'Eur. Child Adolesc. Psychiatry · PMC4820467', title: 'Identifying features of PDA using the DISCO interview', sample: 'Clinical DISCO dataset', finding: 'Mapped an 11-item clinician interview cluster capturing socially shocking avoidance, anxiety, and rapid mood shifts.', limit: 'Describes symptom clustering rather than proving a separate disorder.' },
+      { id: 's5', cat: 'therapeutic', year: 2016, authors: 'Gore Langton E, Frederickson N', journal: 'J. Res. Spec. Educ. Needs · doi:10.1111/1471-3802.12081', title: 'Mapping the educational experiences of children with PDA', sample: 'n = 42 parent respondents', finding: 'Only 48% remained in mainstream school amid high rates of exclusion and placement breakdown.', limit: 'Self-selected parent sample.' },
+      { id: 's6', cat: 'behavioral', year: 2017, authors: 'O\'Nions E, Viding E, Floyd C, et al.', journal: 'Child Adolesc. Ment. Health · doi:10.1111/camh.12242', title: 'Dimensions of difficulty in children with ASD and features of extreme demand avoidance', sample: 'n = 26 detailed parent interviews', finding: 'Avoidance functioned strategically to escape uncertainty, novelty, phobias, and demands rather than manipulative malice.', limit: 'Caregiver interview methodology without direct child testing.' },
+      { id: 's7', cat: 'diagnostic', year: 2018, authors: 'Green J, Absoud M, Grahame V, Malik O, Simonoff E, Le Couteur A, Baird G', journal: 'Lancet Child Adolesc. Health · doi:10.1016/S2352-4642(18)30044-0', title: 'Pathological Demand Avoidance: symptoms but not a syndrome', sample: 'Multidisciplinary consensus critique', finding: 'Argued evidence does not support an independent syndrome, while affirming real, severe difficulties needing tailored support.', limit: 'Narrative synthesis of pre-2018 studies.' },
+      { id: 's8', cat: 'behavioral', year: 2020, authors: 'Stuart L, Grahame V, Honey E, Freeston M', journal: 'Child Adolesc. Ment. Health · doi:10.1111/camh.12336', title: 'Intolerance of uncertainty and anxiety as explanatory frameworks for extreme demand avoidance', sample: 'Clinical youth sample', finding: 'Intolerance of uncertainty predicted all avoidance behaviors; anxiety specifically mediated meltdowns.', limit: 'Cross-sectional caregiver questionnaires.' },
+      { id: 's9', cat: 'measurement', year: 2021, authors: 'O\'Nions E, Happé F, Viding E, Noens I', journal: 'Child Neuropsychology (EDA-8 Refinement)', title: 'Extreme Demand Avoidance in Children with ASD: Refinement of a Caregiver-Report Measure', sample: 'n = 334 autistic youth', finding: 'Refined 8-item scale (0–24, alpha = 0.90; mean 17.31, median 19) independent of age, sex, and ASD severity.', limit: 'No diagnostic cutoff; omits internalized distress and basic needs.' },
+      { id: 's10', cat: 'diagnostic', year: 2021, authors: 'Kildahl AN, Helverschou SB, Rysstad AL, et al.', journal: 'Autism · doi:10.1177/13623613211034382', title: 'Pathological demand avoidance in children and adolescents: A systematic review', sample: '13 empirical studies', finding: 'Concluded evidence cannot establish a separate disorder; noted zero studies asking children themselves, while confirming heavy family strain.', limit: 'Limited by methodological quality of early studies.' },
+      { id: 's11', cat: 'therapeutic', year: 2022, authors: 'Rodgers J, Goodwin J, Parr JR, et al.', journal: 'Autism · PMID: 35790596 · PMC10465370', title: 'Coping with uncertainty in everyday situations (CUES©) feasibility trial', sample: 'N = 50 anxious autistic children (randomized pilot)', finding: '72% attended 4–8 parent sessions; feasible and acceptable program targeting intolerance of uncertainty.', limit: 'Tested in anxious autistic youth broadly, not PDA-stratified.' },
+      { id: 's12', cat: 'diagnostic', year: 2024, authors: 'Haire L, Symonds JE, Senior J, D\'Urso G', journal: 'Frontiers in Education · doi:10.3389/feduc.2024.1230011', title: 'Methods of studying pathological demand avoidance: a scoping review', sample: '22 studies', finding: '21 of 22 studies came from the UK; called for agreed definitions and broader international samples.', limit: 'Methodological scoping review.' },
+      { id: 's13', cat: 'therapeutic', year: 2025, authors: 'Carlozzi NE, Lombard WL, Troost JP, et al.', journal: 'Pediatric Investigation · PMC13291439 · doi:10.1002/ped4.70028', title: 'The Paradigm Shift Program® Pilot Study for parents of children with PDA', sample: 'N = 76 enrolled US parents; n = 60 follow-up', finding: '85% completion; 10/13 parent HRQOL domains and child demand traits improved (p < 0.05). Lowering demands, novelty, and co-regulation rated highest.', limit: 'Uncontrolled single-arm pilot; self-paid, mostly White/higher-SES sample.' },
+      { id: 's14', cat: 'diagnostic', year: 2026, authors: 'Company & Rotella (Jul 2026); Lack et al. (Oct 2026); Mårland et al. (Nov 2026)', journal: 'JADD / Autism Research / Child Psychiatry Hum. Dev.', title: '2026 Systematic Review & Clinical Continuum Cohort Studies', sample: '12 review studies; n = 63 UK clinic; n = 174 Swedish clinic', finding: 'Rated 12 identification studies high risk of circular bias; Mårland (n=174) showed smooth continuous distribution; Lack (n=63) found similar EDA-Q scores in autistic (40.2) vs non-autistic (39.1) referrals.', limit: 'Clinic-referred cross-sectional samples.' },
+      { id: 's15', cat: 'measurement', year: 2026, authors: 'Carlozzi NE, Lai J-S, Lombard WL, et al.', journal: 'PLoS ONE 21(11): e0345827 (Nov 2026)', title: 'The Demand Avoidance and Autonomy Questionnaire (DAAQ)', sample: 'N = 707 US parents (ages 4–17)', finding: 'Validated 36 IRT-calibrated items across Behavioral Expression (20), Basic Needs (10), and Toileting (6).', limit: 'PDA community recruitment; non-diagnostic screening/research measure.' }
+    ];
+
+    // =========================================================================
+    // ACCESSIBILITY & CO-REGULATION CONTROLS
+    // =========================================================================
+    function toggleBreathingDrawer() {
+      breathingOpen = !breathingOpen;
+      const drawer = document.getElementById('breathing-drawer');
+      const btn = document.getElementById('breath-toggle-btn');
+      btn.setAttribute('aria-expanded', String(breathingOpen));
+      if (breathingOpen) {
+        drawer.classList.remove('hidden');
+        startBreathingCue();
+      } else {
+        drawer.classList.add('hidden');
+        if (breathingTimer) clearInterval(breathingTimer);
+      }
+    }
+
+    function startBreathingCue() {
+      if (breathingTimer) clearInterval(breathingTimer);
+      const visual = document.getElementById('breath-phase-visual');
+      let tick = 0;
+      const update = () => {
+        const sec = tick % 10;
+        const phase = sec < 4 ? 'Inhale' : 'Exhale';
+        const rem = sec < 4 ? (4 - sec) : (10 - sec);
+        visual.innerHTML = `<span class="block text-xs font-semibold text-[var(--foreground)]">${phase}</span><span class="block text-sm font-bold text-[var(--primary)]">${rem}s</span>`;
+        tick++;
+      };
+      update();
+      breathingTimer = setInterval(update, 1000);
+    }
+
+    function toggleA11yDrawer() {
+      a11yOpen = !a11yOpen;
+      const drawer = document.getElementById('a11y-drawer');
+      const btn = document.getElementById('a11y-toggle-btn');
+      btn.setAttribute('aria-expanded', String(a11yOpen));
+      drawer.classList.toggle('hidden', !a11yOpen);
+    }
+
+    function syncPillState(btnId, active) {
+      const btn = document.getElementById(btnId);
+      btn.setAttribute('aria-pressed', String(active));
+      if (active) {
+        btn.className = 'ctrl-btn min-h-[40px] px-3 py-1.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold';
+      } else {
+        btn.className = 'ctrl-btn min-h-[40px] px-3 py-1.5 rounded-lg border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)]';
+      }
+    }
+
+    function toggleLargeFont() {
+      largeFont = !largeFont;
+      document.documentElement.classList.toggle('font-large', largeFont);
+      syncPillState('btn-font-size', largeFont);
+    }
+
+    function toggleComfortSpacing() {
+      comfortSpacing = !comfortSpacing;
+      document.body.classList.toggle('comfort-spacing', comfortSpacing);
+      syncPillState('btn-line-spacing', comfortSpacing);
+    }
+
+    function toggleReduceMotion() {
+      reduceMotion = !reduceMotion;
+      document.documentElement.classList.toggle('reduce-motion', reduceMotion);
+      syncPillState('btn-reduce-motion', reduceMotion);
+    }
+
+    // =========================================================================
+    // TABS & GLOBAL PROGRESSIVE DISCLOSURE DEPTH
+    // =========================================================================
+    function handleTabKeydown(event, currentId) {
+      const idx = tabOrder.indexOf(currentId);
+      let nextIdx = -1;
+      if (event.key === 'ArrowRight') nextIdx = (idx + 1) % tabOrder.length;
+      else if (event.key === 'ArrowLeft') nextIdx = (idx - 1 + tabOrder.length) % tabOrder.length;
+      else if (event.key === 'Home') nextIdx = 0;
+      else if (event.key === 'End') nextIdx = tabOrder.length - 1;
+
+      if (nextIdx !== -1) {
+        event.preventDefault();
+        const nextId = tabOrder[nextIdx];
+        switchTab(nextId);
+        document.getElementById('tab-' + nextId).focus();
+      }
+    }
+
+    function switchTab(tabId) {
+      activeTab = tabId;
+      tabOrder.forEach(id => {
+        const panel = document.getElementById('panel-' + id);
+        const tab = document.getElementById('tab-' + id);
+        const isSelected = id === tabId;
+        panel.classList.toggle('hidden', !isSelected);
+        tab.setAttribute('aria-selected', String(isSelected));
+        tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+        if (isSelected) {
+          tab.className = 'ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-4 py-2 rounded-xl text-sm font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] shadow-sm';
+        } else {
+          tab.className = 'ctrl-btn min-h-[44px] inline-flex items-center gap-2 whitespace-nowrap px-3.5 py-2 rounded-xl text-sm font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+        }
+      });
+    }
+
+    function setGlobalDepth(level) {
+      globalDepth = level;
+      scenarioStepDepth = level;
+      Object.keys(cardDepthOverrides).forEach(k => delete cardDepthOverrides[k]);
+      updateDepthButtons();
+      renderScenarioDetail();
+      renderAllCards();
+    }
+
+    function updateDepthButtons() {
+      [1, 2, 3].forEach(lvl => {
+        const btn = document.getElementById('depth-btn-' + lvl);
+        const active = lvl === globalDepth;
+        btn.setAttribute('aria-pressed', String(active));
+        btn.className = active
+          ? 'ctrl-btn min-h-[36px] px-3 py-1 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'ctrl-btn min-h-[36px] px-3 py-1 rounded-lg text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+      });
+    }
+
+    function getCardDepth(id) {
+      return cardDepthOverrides[id] || globalDepth;
+    }
+
+    function setCardDepth(id, depth) {
+      cardDepthOverrides[id] = depth;
+      renderAllCards();
+    }
+
+    function renderProgressiveCard(item) {
+      const depth = getCardDepth(item.id);
+      const showWhy = depth >= 2;
+      const showReceipt = depth >= 3;
+      const badgeHtml = item.badge
+        ? `<span class="inline-block text-xs font-semibold px-2.5 py-0.5 rounded-lg surface-calm text-[var(--primary)] border border-[var(--card-border)] mb-2">${item.badge}</span>`
+        : '';
+
+      return `
+        <article class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-5 space-y-4">
+          <div>
+            ${badgeHtml}
+            <h3 class="text-base sm:text-lg font-semibold text-[var(--foreground)]">${item.title}</h3>
+            <p class="mt-1.5 text-[0.95rem] text-[var(--foreground)] prose-measure">${item.summary}</p>
+          </div>
+
+          ${showWhy ? `
+            <div id="why-${item.id}" class="disclosure-panel rounded-xl border border-[var(--card-border)] surface-calm p-4 space-y-1">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">How &amp; Why This Happens</div>
+              <p class="text-sm text-[var(--foreground)] prose-measure">${item.mechanism}</p>
+            </div>
+          ` : ''}
+
+          ${showReceipt ? `
+            <div id="rec-${item.id}" class="disclosure-panel rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-4 space-y-1">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Peer-Reviewed Study Receipt &amp; Limits</div>
+              <p class="text-xs text-[var(--muted-foreground)] prose-measure">${item.receipt}</p>
+            </div>
+          ` : ''}
+
+          <div class="no-print flex flex-wrap items-center gap-2 pt-0.5">
+            <button type="button"
+              aria-expanded="${showWhy}"
+              onclick="setCardDepth('${item.id}', ${showWhy ? 1 : 2})"
+              class="ctrl-btn min-h-[38px] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--foreground)]">
+              <span>${showWhy ? 'Hide Mechanism' : 'How It Works'}</span>
+              <svg aria-hidden="true" class="w-3.5 h-3.5 transition-transform ${showWhy ? 'rotate-180' : ''}" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <button type="button"
+              aria-expanded="${showReceipt}"
+              onclick="setCardDepth('${item.id}', ${showReceipt ? (showWhy ? 2 : 1) : 3})"
+              class="ctrl-btn min-h-[38px] inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+              <span>${showReceipt ? 'Hide Study Citation' : 'Study Citation'}</span>
+            </button>
+          </div>
+        </article>
+      `;
+    }
+
+    // =========================================================================
+    // PANEL 1: RIGHT NOW SITUATION RENDERER (TRUE PROGRESSIVE DISCLOSURE)
+    // =========================================================================
+    function selectScenario(id) {
+      activeScenarioId = id;
+      scenarioStepDepth = globalDepth;
+      renderScenarioButtons();
+      renderScenarioDetail();
+    }
+
+    function setScenarioStepDepth(lvl) {
+      scenarioStepDepth = lvl;
+      renderScenarioDetail();
+    }
+
+    function renderScenarioButtons() {
+      document.getElementById('scenario-buttons').innerHTML = scenarios.map(s => {
+        const selected = s.id === activeScenarioId;
+        return `
+          <button type="button" role="radio" aria-checked="${selected}" onclick="selectScenario('${s.id}')"
+            class="ctrl-btn min-h-[68px] text-left rounded-xl p-3.5 border flex items-start gap-3 ${selected
+              ? 'border-[var(--primary)] surface-calm ring-1 ring-[var(--primary)]'
+              : 'border-[var(--border)] bg-[var(--background)] hover:bg-[var(--card)]'}">
+            <span class="w-9 h-9 rounded-lg bg-[var(--card)] border border-[var(--card-border)] flex items-center justify-center shrink-0 text-[var(--primary)]">
+              <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${s.icon}</svg>
+            </span>
+            <span class="min-w-0">
+              <span class="block text-sm font-semibold text-[var(--foreground)]">${s.title}</span>
+              <span class="block text-xs text-[var(--muted-foreground)] mt-0.5">${s.subtitle}</span>
+            </span>
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderScenarioDetail() {
+      const s = scenarios.find(x => x.id === activeScenarioId);
+      const depth = Math.max(scenarioStepDepth, globalDepth);
+
+      document.getElementById('scenario-detail').innerHTML = `
+        <div class="disclosure-panel rounded-2xl border border-[var(--card-border)] bg-[var(--background)] p-5 sm:p-6 space-y-5">
+          <!-- Layer 1: One Calm Headline + Visual Phrase Swap -->
+          <div class="space-y-1">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">First Move · Keep It Simple</div>
+            <h3 class="text-lg font-semibold text-[var(--foreground)] prose-measure">${s.calmHeadline}</h3>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+            <div class="rounded-xl border surface-caution p-4 space-y-1.5">
+              <div class="flex items-center gap-1.5 text-xs font-semibold text-[var(--error)]">
+                <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+                <span>Spikes Threat &amp; Panic</span>
+              </div>
+              <p class="text-sm text-[var(--foreground)]">${s.insteadOf}</p>
+            </div>
+
+            <div class="rounded-xl border surface-safe p-4 space-y-1.5">
+              <div class="flex items-center gap-1.5 text-xs font-semibold text-[var(--success)]">
+                <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Protects Autonomy &amp; Safety</span>
+              </div>
+              <p class="text-sm font-medium text-[var(--foreground)]">${s.trySaying}</p>
+            </div>
+          </div>
+
+          <!-- Layer 2: Step-by-Step Practical Actions & After-Calm Plan -->
+          ${depth >= 2 ? `
+            <div class="disclosure-panel grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+              <div class="rounded-xl border border-[var(--card-border)] bg-[var(--card)] p-4 space-y-2">
+                <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">3 Practical Steps Right Now</div>
+                <ol class="list-decimal pl-5 space-y-1.5 text-sm text-[var(--foreground)]">
+                  ${s.immediate.map(step => `<li>${step}</li>`).join('')}
+                </ol>
+              </div>
+              <div class="rounded-xl border border-[var(--card-border)] bg-[var(--card)] p-4 space-y-2">
+                <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Why This Works &amp; When Calm Returns</div>
+                <p class="text-sm text-[var(--foreground)]">${s.whyItWorks}</p>
+                <p class="text-xs text-[var(--muted-foreground)] pt-1 border-t border-[var(--card-border)]">Later: ${s.afterCalm}</p>
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- Layer 3: Research Citation -->
+          ${depth >= 3 ? `
+            <div class="disclosure-panel rounded-xl border border-[var(--card-border)] bg-[var(--card)] p-4 space-y-1">
+              <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Verified Study Basis</div>
+              <p class="text-xs text-[var(--muted-foreground)]">${s.receipt}</p>
+            </div>
+          ` : ''}
+
+          <!-- Progressive Unfold Controls -->
+          <div class="no-print flex flex-wrap items-center gap-2 pt-1">
+            <button type="button"
+              aria-expanded="${depth >= 2}"
+              onclick="setScenarioStepDepth(${depth >= 2 ? 1 : 2})"
+              class="ctrl-btn min-h-[40px] inline-flex items-center gap-1.5 px-4 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-xs font-semibold text-[var(--foreground)]">
+              <span>${depth >= 2 ? 'Show Phrase Swap Only' : 'Show 3 Next Steps & Clinical Why'}</span>
+              <svg aria-hidden="true" class="w-3.5 h-3.5 transition-transform ${depth >= 2 ? 'rotate-180' : ''}" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+
+            <button type="button"
+              aria-expanded="${depth >= 3}"
+              onclick="setScenarioStepDepth(${depth >= 3 ? 2 : 3})"
+              class="ctrl-btn min-h-[40px] px-3.5 py-2 rounded-xl border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
+              ${depth >= 3 ? 'Hide Study Citation' : 'View Study Citation'}
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // PANEL 2: INTERACTIVE SVG NERVOUS-SYSTEM WAVE
+    // =========================================================================
+    function selectLadder(idx) {
+      activeLadderIdx = idx;
+      renderLadder();
+    }
+
+    function renderLadder() {
+      // Update SVG Interactive Nodes
+      const svgNodes = document.getElementById('wave-svg-nodes');
+      svgNodes.innerHTML = ladderStages.map((st, i) => {
+        const active = i === activeLadderIdx;
+        return `
+          <g style="cursor: pointer;" onclick="selectLadder(${i})">
+            ${active ? `<circle cx="${st.x}" cy="${st.y}" r="18" fill="var(--primary)" fill-opacity="0.22" />` : ''}
+            <circle cx="${st.x}" cy="${st.y}" r="${active ? 12.5 : 10.5}"
+              fill="${active ? 'var(--primary)' : 'var(--card)'}"
+              stroke="var(--primary)" stroke-width="2" />
+            <text x="${st.x}" y="${st.y}"
+              text-anchor="middle" dominant-baseline="central"
+              fill="${active ? 'var(--primary-foreground)' : 'var(--foreground)'}"
+              font-size="13" font-weight="700">
+              ${st.num}
+            </text>
+          </g>
+        `;
+      }).join('');
+
+      // Accessible Button Bar
+      document.getElementById('ladder-steps').innerHTML = ladderStages.map((st, i) => {
+        const active = i === activeLadderIdx;
+        return `
+          <button type="button" role="tab" aria-selected="${active}" onclick="selectLadder(${i})"
+            class="ctrl-btn min-h-[54px] text-left rounded-xl p-3 border ${active
+              ? 'border-[var(--primary)] surface-calm ring-1 ring-[var(--primary)]'
+              : 'border-[var(--border)] bg-[var(--background)]'}">
+            <div class="text-xs font-semibold text-[var(--primary)]">${st.level}</div>
+            <div class="text-xs sm:text-sm font-semibold text-[var(--foreground)] mt-0.5">${st.name}</div>
+          </button>
+        `;
+      }).join('');
+
+      const cur = ladderStages[activeLadderIdx];
+      document.getElementById('ladder-detail').innerHTML = `
+        <div class="disclosure-panel grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div class="space-y-1">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">What Adults See Outside</div>
+            <p class="text-[var(--foreground)]">${cur.outside}</p>
+          </div>
+          <div class="space-y-1">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">Inside Your Child's Body</div>
+            <p class="text-[var(--foreground)]">${cur.inside}</p>
+          </div>
+          <div class="space-y-1">
+            <div class="text-xs font-semibold uppercase tracking-wider text-[var(--primary)]">Calming Parent Move</div>
+            <p class="font-medium text-[var(--foreground)]">${cur.parentMove}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // PANEL 3: DIFFERENTIAL COMPARISON CARDS & QUESTIONNAIRES
+    // =========================================================================
+    function selectDifferential(id) {
+      activeDiffId = id;
+      renderDifferential();
+    }
+
+    function renderDifferential() {
+      document.getElementById('diff-tabs').innerHTML = Object.keys(differentials).map(key => {
+        const active = key === activeDiffId;
+        return `
+          <button type="button" role="tab" aria-selected="${active}" onclick="selectDifferential('${key}')"
+            class="ctrl-btn min-h-[40px] px-3.5 py-2 rounded-xl text-xs sm:text-sm font-medium ${active
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold'
+              : 'border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]'}">
+            vs. ${differentials[key].name}
+          </button>
+        `;
+      }).join('');
+
+      const d = differentials[activeDiffId];
+      document.getElementById('diff-content').innerHTML = `
+        <div class="disclosure-panel space-y-3">
+          <p class="text-sm font-medium text-[var(--foreground)] prose-measure">${d.headline}</p>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            ${d.items.map(row => `
+              <div class="rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-4 space-y-2.5">
+                <div class="text-xs font-semibold uppercase tracking-wider text-[var(--muted-foreground)]">${row.label}</div>
+                <div class="space-y-1">
+                  <div class="text-xs font-semibold text-[var(--primary)]">PDA Profile</div>
+                  <p class="text-sm text-[var(--foreground)]">${row.pda}</p>
+                </div>
+                <div class="space-y-1 pt-2 border-t border-[var(--card-border)]">
+                  <div class="text-xs font-semibold text-[var(--muted-foreground)]">${d.name}</div>
+                  <p class="text-sm text-[var(--muted-foreground)]">${row.other}</p>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleInstrument(id) {
+      openInstruments[id] = !openInstruments[id];
+      renderInstruments();
+    }
+
+    function renderInstruments() {
+      document.getElementById('instrument-list').innerHTML = instruments.map(inst => {
+        const isOpen = openInstruments[inst.id] || globalDepth >= 2;
+        return `
+          <div class="rounded-xl border border-[var(--card-border)] bg-[var(--background)] p-4 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div>
+                <div class="text-xs font-medium text-[var(--muted-foreground)]">${inst.meta}</div>
+                <h4 class="text-sm sm:text-base font-semibold text-[var(--foreground)] mt-0.5">${inst.name}</h4>
+              </div>
+              <button type="button" aria-expanded="${isOpen}" onclick="toggleInstrument('${inst.id}')"
+                class="no-print ctrl-btn min-h-[38px] self-start sm:self-auto px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--card)] text-xs font-medium text-[var(--foreground)]">
+                ${isOpen ? 'Hide Scoring & Limits' : 'Scoring & Limits'}
+              </button>
+            </div>
+            <p class="text-sm text-[var(--foreground)] prose-measure">${inst.quick}</p>
+            ${isOpen ? `
+              <div class="disclosure-panel grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                <div class="rounded-lg border border-[var(--card-border)] bg-[var(--card)] p-3.5 space-y-1">
+                  <div class="font-semibold text-[var(--foreground)]">Validation Data</div>
+                  <p class="text-[var(--muted-foreground)]">${inst.details}</p>
+                </div>
+                <div class="rounded-lg border surface-amber p-3.5 space-y-1">
+                  <div class="font-semibold text-[var(--foreground)]">Important Clinical Limits</div>
+                  <p class="text-[var(--foreground)]">${inst.limits}</p>
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    // =========================================================================
+    // PANEL 4: PHRASE TRANSLATOR & DEMAND BUDGET
+    // =========================================================================
+    function selectTranslator(idx) {
+      activeTranslatorIdx = idx;
+      renderTranslator();
+    }
+
+    function renderTranslator() {
+      document.getElementById('translator-topics').innerHTML = phraseTranslations.map((t, i) => {
+        const active = i === activeTranslatorIdx;
+        return `
+          <button type="button" role="tab" aria-selected="${active}" onclick="selectTranslator(${i})"
+            class="ctrl-btn min-h-[40px] px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium ${active
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold'
+              : 'border border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]'}">
+            ${t.topic}
+          </button>
+        `;
+      }).join('');
+
+      const cur = phraseTranslations[activeTranslatorIdx];
+      document.getElementById('translator-output').innerHTML = `
+        <div class="disclosure-panel space-y-3">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+            <div class="rounded-xl border surface-caution p-4 space-y-1.5">
+              <div class="flex items-center gap-1.5 text-xs font-semibold text-[var(--error)]">
+                <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+                <span>Direct Command (Triggers Threat)</span>
+              </div>
+              <p class="text-sm text-[var(--foreground)]">${cur.direct}</p>
+            </div>
+            <div class="rounded-xl border surface-safe p-4 space-y-1.5">
+              <div class="flex items-center gap-1.5 text-xs font-semibold text-[var(--success)]">
+                <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Declarative / Low-Pressure</span>
+              </div>
+              <p class="text-sm font-medium text-[var(--foreground)]">${cur.declarative}</p>
+            </div>
+            <div class="rounded-xl border border-[var(--card-border)] surface-calm p-4 space-y-1.5">
+              <div class="flex items-center gap-1.5 text-xs font-semibold text-[var(--primary)]">
+                <svg aria-hidden="true" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5z" stroke-linejoin="round"/></svg>
+                <span>Playful / Depersonalized</span>
+              </div>
+              <p class="text-sm text-[var(--foreground)]">${cur.playful}</p>
+            </div>
+          </div>
+          <p class="text-xs text-[var(--muted-foreground)]">Why this shift works: ${cur.why}</p>
+        </div>
+      `;
+    }
+
+    function toggleLoadFactor(idx) {
+      if (activeLoadItems.has(idx)) activeLoadItems.delete(idx);
+      else activeLoadItems.add(idx);
+      renderLoadBudget();
+    }
+
+    function resetLoadChecks() {
+      activeLoadItems.clear();
+      renderLoadBudget();
+    }
+
+    function renderLoadBudget() {
+      document.getElementById('load-checklist').innerHTML = loadFactors.map((f, i) => {
+        const checked = activeLoadItems.has(i);
+        return `
+          <button type="button" role="checkbox" aria-checked="${checked}" onclick="toggleLoadFactor(${i})"
+            class="ctrl-btn min-h-[50px] flex items-center justify-between gap-3 text-left rounded-xl border p-3.5 ${checked
+              ? 'border-[var(--primary)] surface-calm text-[var(--foreground)]'
+              : 'border-[var(--border)] bg-[var(--background)] text-[var(--foreground)]'}">
+            <span class="text-sm font-medium">${f.label}</span>
+            <span class="shrink-0 inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-lg ${checked
+              ? 'bg-[var(--primary)] text-[var(--primary-foreground)]'
+              : 'bg-[var(--card)] border border-[var(--card-border)] text-[var(--muted-foreground)]'}">
+              ${checked ? '✓ Active' : '+ Add'}
+            </span>
+          </button>
+        `;
+      }).join('');
+
+      let score = 0;
+      activeLoadItems.forEach(i => { score += loadFactors[i].weight; });
+      score = Math.min(100, score);
+
+      let zoneLabel = 'Steady Reserve · Collaborative Pace';
+      let advice = 'Your child likely has room for gentle side-by-side collaboration, declarative invites, and flexible choices.';
+      let barColor = 'var(--success)';
+      let boxClass = 'surface-safe';
+
+      if (score >= 60) {
+        zoneLabel = 'High Cumulative Load · Sanctuary Mode Today';
+        advice = 'Keep physical safety only and drop optional chores, homework, or hygiene battles tonight. Quiet co-regulation and silent snack access protect against burnout.';
+        barColor = 'var(--error)';
+        boxClass = 'surface-caution';
+      } else if (score >= 30) {
+        zoneLabel = 'Narrowing Reserve · Halve Optional Requests';
+        advice = 'Trim errands or stacked instructions by half. Offer partner/scribe help and build in 45+ minutes of quiet decompression.';
+        barColor = 'var(--warning)';
+        boxClass = 'surface-amber';
+      }
+
+      const readout = document.getElementById('load-readout');
+      readout.className = `rounded-xl border p-4 sm:p-5 space-y-2.5 ${boxClass}`;
+      readout.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-sm sm:text-base font-semibold text-[var(--foreground)]">${zoneLabel}</div>
+          <div class="text-xs font-semibold px-2.5 py-1 rounded-lg bg-[var(--card)] border border-[var(--card-border)] text-[var(--foreground)]">
+            Estimated Demand Load: ${score}%
+          </div>
+        </div>
+        <div class="w-full h-3 rounded-full bg-[var(--card)] border border-[var(--card-border)] overflow-hidden" role="progressbar" aria-valuenow="${score}" aria-valuemin="0" aria-valuemax="100" aria-label="Estimated nervous system demand load">
+          <div class="h-full transition-all duration-200" style="width: ${score}%; background-color: ${barColor};"></div>
+        </div>
+        <p class="text-sm text-[var(--foreground)] prose-measure">${advice}</p>
+      `;
+    }
+
+    // =========================================================================
+    // PANEL 5: SCHOOL BRIEF & PRIMARY STUDY LIBRARY
+    // =========================================================================
+    let briefOpen = false;
+    function toggleSchoolBrief() {
+      briefOpen = !briefOpen;
+      const body = document.getElementById('school-brief-body');
+      const btn = document.getElementById('toggle-brief-btn');
+      btn.setAttribute('aria-expanded', String(briefOpen));
+      body.classList.toggle('hidden', !briefOpen);
+      btn.textContent = briefOpen ? 'Close Preview' : 'Preview Brief';
+    }
+
+    function copySchoolBrief() {
+      const text = [
+        'FUNCTIONAL SUPPORT SUMMARY: EXTREME DEMAND AVOIDANCE (PDA PROFILE)',
+        '',
+        '1. Clinical & Legal Framing:',
+        'Pathological Demand Avoidance (PDA) describes an anxiety- and uncertainty-driven resistance to everyday requests, documented clinically as a behavioral profile (most commonly within Autism Spectrum Disorder) rather than a standalone DSM-5-TR or ICD-11 code. Both US education law (IDEA / Section 504) and UK SEND law (Children and Families Act 2014 s.36(8)) base accommodations on documented functional need, never on having a standalone PDA code.',
+        '',
+        '2. Why Point Charts & Sanctions Backfire:',
+        'Token boards, public praise, detention warnings, and compliance ultimatums heighten intolerance of uncertainty and loss of autonomy (Stuart et al., 2020; Carlozzi et al., 2025). Escalation or shutdown is an involuntary panic reaction.',
+        '',
+        '3. Practical Classroom Accommodations:',
+        '- Swap direct commands for declarative information or side-by-side collaboration.',
+        '- Offer genuine choices over task order, output format, or workspace.',
+        '- Provide a non-punitive quiet exit pass before sensory or demand panic peaks.',
+        '- Reduce timed tests and homework volume during cumulative fatigue or burnout.',
+        '',
+        '4. Peer-Reviewed Citations:',
+        '- NICE Clinical Guideline CG128 (Autism under 19s)',
+        '- Gore Langton & Frederickson (2016), J. Res. Spec. Educ. Needs, doi:10.1111/1471-3802.12081',
+        '- Stuart et al. (2020), Child Adolesc. Ment. Health, doi:10.1111/camh.12336',
+        '- Carlozzi et al. (2025/2026), Pediatric Investigation, PMCID: PMC13291439'
+      ].join('\n');
+
+      const btn = document.getElementById('copy-brief-btn');
+      const status = document.getElementById('copy-status');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          btn.textContent = '✓ Copied to Clipboard';
+          status.textContent = 'School accommodation brief copied to clipboard.';
+          setTimeout(() => { btn.textContent = 'Copy for School'; }, 2200);
+        }).catch(() => {
+          if (!briefOpen) toggleSchoolBrief();
+        });
+      } else if (!briefOpen) {
+        toggleSchoolBrief();
+      }
+    }
+
+    function filterStudies(cat) {
+      activeStudyFilter = cat;
+      renderStudies();
+    }
+
+    function toggleStudy(id) {
+      openStudies[id] = !openStudies[id];
+      renderStudies();
+    }
+
+    function renderStudies() {
+      ['all', 'diagnostic', 'behavioral', 'measurement', 'therapeutic'].forEach(cat => {
+        const btn = document.getElementById('study-filter-' + cat);
+        const active = cat === activeStudyFilter;
+        btn.setAttribute('aria-pressed', String(active));
+        btn.className = active
+          ? 'ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]'
+          : 'ctrl-btn min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-medium border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)]';
+      });
+
+      const visible = activeStudyFilter === 'all'
+        ? studies
+        : studies.filter(s => s.cat === activeStudyFilter);
+
+      document.getElementById('study-list').innerHTML = visible.map(st => {
+        const isOpen = openStudies[st.id] || globalDepth >= 3;
+        return `
+          <article class="rounded-2xl border border-[var(--border)] bg-[var(--card)] p-4 sm:p-5 space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-2.5">
+              <div class="space-y-0.5">
+                <div class="text-xs font-semibold text-[var(--primary)]">${st.year} · ${st.authors}</div>
+                <h3 class="text-sm sm:text-base font-semibold text-[var(--foreground)]">${st.title}</h3>
+                <div class="text-xs text-[var(--muted-foreground)]">${st.journal}</div>
+              </div>
+              <button type="button" aria-expanded="${isOpen}" onclick="toggleStudy('${st.id}')"
+                class="no-print ctrl-btn min-h-[38px] shrink-0 self-start px-3 py-1.5 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs font-medium text-[var(--foreground)]">
+                ${isOpen ? 'Hide Sample & Limits' : 'Sample & Limits'}
+              </button>
+            </div>
+            <p class="text-sm text-[var(--foreground)] prose-measure">${st.finding}</p>
+            ${isOpen ? `
+              <div class="disclosure-panel grid grid-cols-1 md:grid-cols-2 gap-3 pt-1 text-xs">
+                <div class="rounded-xl border border-[var(--card-border)] surface-calm p-3.5 space-y-0.5">
+                  <div class="font-semibold text-[var(--foreground)]">Sample &amp; Design</div>
+                  <p class="text-[var(--foreground)]">${st.sample}</p>
+                </div>
+                <div class="rounded-xl border surface-amber p-3.5 space-y-0.5">
+                  <div class="font-semibold text-[var(--foreground)]">Methodological Limitation</div>
+                  <p class="text-[var(--foreground)]">${st.limit}</p>
+                </div>
+              </div>
+            ` : ''}
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderAllCards() {
+      document.getElementById('behavior-cards').innerHTML = behaviorFindings.map(renderProgressiveCard).join('');
+      document.getElementById('diagnosis-cards').innerHTML = diagnosisCards.map(renderProgressiveCard).join('');
+      document.getElementById('therapy-cards').innerHTML = therapyApproaches.map(renderProgressiveCard).join('');
+      renderInstruments();
+      renderStudies();
+    }
+
+    function toggleNightTheme() {
+      if (typeof window.__applyStandaloneTheme === 'function') {
+        const nextDark = !window.__isDarkStandalone;
+        window.__applyStandaloneTheme(nextDark);
+        syncPillState('btn-night-theme', nextDark);
+      }
+    }
+
+    // =========================================================================
+    // INITIALIZE
+    // =========================================================================
+    if (typeof window.__isDarkStandalone === 'boolean') {
+      const nightBtn = document.getElementById('btn-night-theme');
+      nightBtn.classList.remove('hidden');
+      syncPillState('btn-night-theme', window.__isDarkStandalone);
+    }
+    if (reduceMotion) {
+      document.documentElement.classList.add('reduce-motion');
+      syncPillState('btn-reduce-motion', true);
+    }
+    updateDepthButtons();
+    switchTab('now');
+    renderScenarioButtons();
+    renderScenarioDetail();
+    renderLadder();
+    renderDifferential();
+    renderTranslator();
+    renderLoadBudget();
+    renderAllCards();
+  </script>
+</body>
+</html>
